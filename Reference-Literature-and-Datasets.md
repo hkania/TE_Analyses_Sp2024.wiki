@@ -3,8 +3,8 @@
 * Unmapped reads can be found on the cluster with the following path /datacommons/yoderlab/users/CAROSEG/Petriky_mistery/MALARIA/Unmapped_reads.
 * It currently includes 96 short-read assemblies and will eventually include an additional 96 short-read assemblies and 5 long-read assemblies. 
 
-## NCBI Data (reference genomes & how to download them to a HPC.
-``
+## NCBI Data (reference genomes)
+*LIST HERE
 
 ## Exploring the unmapped DNA and RNA reads in a songbird genome 
 
