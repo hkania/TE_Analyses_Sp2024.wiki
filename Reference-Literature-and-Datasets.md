@@ -1,10 +1,18 @@
 ## Lab Data
 * The tasks at hand make use of the Yoder Lab's whole genome sequences dataset. 
-* Unmapped reads can be found on the cluster with the following path /datacommons/yoderlab/users/CAROSEG/Petriky_mistery/MALARIA/Unmapped_reads.
+
 * It currently includes 96 short-read assemblies and will eventually include an additional 96 short-read assemblies and 5 long-read assemblies. 
 
+* Unmapped reads can be found on the cluster with the following path /datacommons/yoderlab/users/CAROSEG/Petriky_mistery/MALARIA/Unmapped_reads.
+
 ## NCBI Data (reference genomes)
-*LIST HERE
+* Link to full genome on NCBI Datasets: https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000165445.2/
+
+* Example command of how to download one chromosome for trials. (Assumes an activated conda environment with ncbi_datasets installed)
+  * `datasets download genome accession GCF_000165445.2 --chromosomes 22  --filename Mic_mur_chrom22.zip`
+
+* Example command of how to download entire genome when ready for Earlgrey or subsequent analyses.
+  * `datasets download genome accession GCF_000165445.2 --filename Mic_mur_chrom22.zip`
 
 ## Exploring the unmapped DNA and RNA reads in a songbird genome 
 
