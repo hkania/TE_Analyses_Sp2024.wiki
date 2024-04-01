@@ -30,3 +30,9 @@
 * Data: https://github.com/caballero/Garlic  
 
 * Description: GARLIC is a sequence simulator that models from a given genome and removes annotated regions to provide a ‘background’ genome. One can then insert regions of interest. 
+
+## Dfam
+* Link to Dfam: https://www.dfam.org/home
+
+## Repbase
+* Link to Repbase: https://www.girinst.org/repbase/
