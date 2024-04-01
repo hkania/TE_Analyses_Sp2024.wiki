@@ -30,9 +30,19 @@
 * Data: https://github.com/caballero/Garlic  
 
 * Description: GARLIC is a sequence simulator that models from a given genome and removes annotated regions to provide a ‘background’ genome. One can then insert regions of interest. 
+> This software generated biologically relevant data in that in mirrors the characteristics of real background genomic data.
+
+## Software evaluation for de novo detection of transposons
+* Paper Link: https://mobilednajournal.biomedcentral.com/articles/10.1186/s13100-022-00266-2#Sec2
+
+* Data: https://github.com/IOB-Muenster/denovoTE-eval
+
+* Description: This software was developed with the purpose of simulating genomic data with realistic transposable elements. It works by simulating a genome with a specified GC content and then bombarding the genome with TEs specified by the user. Intriguingly, the user can simulate TE evolutionary history via specifying percent identity, percent indels, percent fragmentation, and percent nested.
+> Note, the only biological insight taken on from the simulation pipeline is the GC content.
 
 ## Dfam
 * Link to Dfam: https://www.dfam.org/home
 
 ## Repbase
 * Link to Repbase: https://www.girinst.org/repbase/
+> Need to use the account made with Duke. More curated than Dfam.
