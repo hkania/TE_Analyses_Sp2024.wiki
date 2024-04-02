@@ -10,6 +10,11 @@
   * `conda install -c conda-forge ncbi-datasets-cli`
   * Website for list of packages on bioconda and installation commands: https://bioconda.github.io/conda-package_index.html
 
+## Connecting git to HPC command line
+* Helpful website for pushing files: https://gist.github.com/xirixiz/b6b0c6f4917ce17a90e00f9b60566278
+* Helpful website for setting up ssh key: https://chtc.cs.wisc.edu/uw-research-computing/github-remote-access
+* Helpful cheatsheet of commands: https://education.github.com/git-cheat-sheet-education.pdf
+
 ## Unmapped Reads Workflow
 * Packages Needed
   * Abyss (Bioconda)
