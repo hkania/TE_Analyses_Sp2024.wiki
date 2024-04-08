@@ -6,8 +6,11 @@
 * Built a database with repeats from Repbase to blast the assemblies against
 * For Petricky1 in /work/hpk4/megahit/petriky1/P1_S17_SE_assembly/final.contigs.fa
 `blastn -query /work/hpk4/megahit/petriky1/P1_S17_SE_assembly/final.contigs.fa -db repbase_ncbi -out ../petriky1_blastn.txt -outfmt 6`
-  * Outfmt 6 provides a readable format with hits
+  * outfmt 6 flag provides a readable format with hits
+    * Query ID, subject ID, % identity, alignment length, mismatches, gap openings, query start, query end, subject start, subject end, e-value, bit score 
   * repbase_ncbi assumes location /cwork/hpk4
+  * Used [this website](https://conmeehan.github.io/blast+tutorial.html) for help.
+
 # Genome Simulations
 
 ## April 2, 2024
