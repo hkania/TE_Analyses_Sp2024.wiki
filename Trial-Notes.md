@@ -3,13 +3,21 @@
 # Unmapped Reads
 
 ## April 8, 2024
-* Built a database with repeats from Repbase to blast the assemblies against
+* Built a database with repeats from Repbase to blast the assemblies against (see workflow [here](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Workflows#general-workflows).)
 * For Petricky1 in /work/hpk4/megahit/petriky1/P1_S17_SE_assembly/final.contigs.fa
-`blastn -query /work/hpk4/megahit/petriky1/P1_S17_SE_assembly/final.contigs.fa -db repbase_ncbi -out ../petriky1_blastn.txt -outfmt 6`
+
+`blastn -query /cwork/hpk4/megahit/petriky1/P1_S17_SE_assembly/final.contigs.fa -db repbase_ncbi -out ../petriky1_blastn.txt -outfmt 6`
   * outfmt 6 flag provides a readable format with hits
     * Query ID, subject ID, % identity, alignment length, mismatches, gap openings, query start, query end, subject start, subject end, e-value, bit score 
-  * repbase_ncbi assumes location /cwork/hpk4
+  *  **VERY IMPORTANT THAT YOU RUN THIS IN THE SAME FOLDER AS THE DATABASE OR POINT CORRECTLY!!!!!!!!!**
   * Used [this website](https://conmeehan.github.io/blast+tutorial.html) for help.
+
+* After running Abyss, looked for all final contigs in the assembly folder using this command. 
+
+`find . -type f -name "final.contigs.fa"`
+  * Then, I copied and edited in BBEdit to add in full path names in order to generate a .txt file for a slurm array to run NCBI_blast on 10 genomes imultaneously.
+
+
 
 # Genome Simulations
 
