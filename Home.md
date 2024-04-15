@@ -1,5 +1,3 @@
-Wiki for Hannah's Spring 2024 Analyses
-
 # Wiki Pages
 ## [Reference Literature and Datasets](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature-and-Datasets)
 * Here there are links to relevant data and background reading.
