@@ -14,6 +14,10 @@
 * Helpful website for pushing files: https://gist.github.com/xirixiz/b6b0c6f4917ce17a90e00f9b60566278
 * Helpful website for setting up ssh key: https://chtc.cs.wisc.edu/uw-research-computing/github-remote-access
 * Helpful cheatsheet of commands: https://education.github.com/git-cheat-sheet-education.pdf
+### Removing a file from local (command line) and remote simultaneously
+`git rm file`
+`git commit -am "message"`
+`git push --force -u origin main`
 
 ## Unmapped Reads Workflow
 * Packages Needed
