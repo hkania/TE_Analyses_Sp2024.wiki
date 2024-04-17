@@ -23,7 +23,7 @@ First, I aim to blast the unmapped reads from whole genome short read sequences 
 </details>
 
 ## Data Sets
-See [Reference Literature and Datasets](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature-and-Datasets)
+See [Reference Literature, Datasets, & Software](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature,-Datasets,-&-Software)
 
 <details>
   <summary>Details</summary>
@@ -71,7 +71,7 @@ Metadata associated with the scripts used are held within folders for each step.
 Data formats and metadata -- what standard data formats are relevant to your workflow? What types of metadata will be important to incorporate into your analyses?
 
 ## Software
-See [Reference Literature and Datasets](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature-and-Datasets)
+See [Reference Literature, Datasets, & Software](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature,-Datasets,-&-Software)
 Major software tools and/or pipelines -- provide names and brief descriptions of the major software tools you anticipate using and what they do / accomplish as it relates to your goals. What operating systems do these tools run on? Do they have special requirements in terms of computing hardware? What are the licensing terms? If the software is commercial, what sort of funds will be necessary to license their use?
 
 <details>
