@@ -23,3 +23,11 @@
 
 ## April 2, 2024
 * For the .py script (https://github.com/IOB-Muenster/denovoTE-eval/blob/main/random_sequence_TEs.py) lines 52-61 are where to specify the 'random sequence.' The challenge will be to remove this random generation and simply input the TEs.
+
+## April 17, 2024
+* Ran out of space for conda environments, so set up a group miniconda.
+  * This is now the base conda upon opening the terminal.
+  * To change the base to personal ones, follow these commands.
+  * `conda deactivate`
+  * `source /hpc/home/hpk4/miniconda3/etc/profile.d/conda.sh`
+  * `conda activate xxx`
