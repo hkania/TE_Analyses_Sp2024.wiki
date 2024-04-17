@@ -3,7 +3,7 @@
 * This page details the overview of Hannah's Spring 2024 Data Science Final
 * It is outlined to mirror the provided framework, linked [here](https://github.com/Bio724D/Bio724D_2023_2024/wiki/Spring-2024%3A-Final-Project-Description).
 
-## [Reference Literature and Datasets](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature-and-Datasets)
+## [Reference Literature and Datasets](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature,-Datasets,-&-Software)
 * This page includes links to relevant data and background reading.
 
 ## [Trial Notes](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Trial-Notes)
