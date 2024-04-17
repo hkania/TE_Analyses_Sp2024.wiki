@@ -61,8 +61,8 @@ The raw data is held within fasta.gz and bam files. These files include sequenci
 * See [/unmapped_reads/abyss_unmapped/fasta](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/unmapped_reads/abyss_unmapped/fasta) directory for an example of one sample's raw zipped fastas and bam file.
 * See [/example_data/P1_S17_SE_assembly](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/unmapped_reads/example_data/P1_S17_SE_assembly) for examples of pipeline outputs.
 ### Metadata:
-General metadata can be found in an overview file which contains information about each sample: ID, location, status, etcetera. Importantly, location, sample status (old, new, DLC), and sample type will all inform downstream analyses.
-* See Metadata Overview file.
+General metadata can be found in an overview file which contains information about each sample: ID, location, species, sampling trip, location collected, related question in the larger lab project, and sample group. Importantly, location and sample group will inform downstream analyses.
+* See [/unmapped_reads/historical_hybrids_metadata.csv](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/unmapped_reads/historical_hybrids_metadata.csv)
 
 Metadata associated with the scripts used are held within folders for each step. These metadata specifically inform on file paths and sample names.
 * See [/unmapped_reads/megahit/metadata](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/unmapped_reads/megahit/metadata) for metadata associated with running my trimmomatic and megahit scripts.
