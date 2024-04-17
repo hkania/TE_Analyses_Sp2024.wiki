@@ -25,8 +25,13 @@
 ### Checking remote git
 `git config --get remote.origin.url`
 
+### Checking directory size
+`du -h directory` This includes subdirectories
+
+`du -sh directory` returns the size of the specified folder only
+
 ## Unmapped Reads Workflow
-* Packages Needed
+* Packages/Software Needed
   * Abyss (Bioconda)
   * Megahit (On cluster)
   * Earlgrey (Bioconda)
@@ -55,3 +60,6 @@
 * Made sure to move the resulting files into a new folder to point to when using NCBI_blast
 
 ## Simulated Genomes Workflow
+* Packages/Software Needed
+  * Garlic (Version 1.4 is in working condition) 
+    * personal path `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/`
