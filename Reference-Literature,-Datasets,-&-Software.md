@@ -33,19 +33,19 @@
 
 * Operating Parameters: MEGAHIT runs as a package on the cluster, and when it is called on a script you only need to provide the expected files. See [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/unmapped_reads/megahit/scripts/megahit_P1.sh) for an example use in a sbatch script.
 
-* Licensing:
+* Licensing: [GPL-3.0 license](https://github.com/voutcn/megahit?tab=GPL-3.0-1-ov-file#); explanation of the license [here](https://gist.github.com/kn9ts/cbe95340d29fc1aaeaa5dd5c059d2e60).
 
 * My Plan: I will use MEGAHIT to assembly my unmapped reads into larger contigs. 
 
-## Repbase
+## RepBase
 * Link to Repbase: https://www.girinst.org/repbase/
 > Need to use the account made with Duke. More curated than Dfam.
 
-* Operating Parameters:
+* Operating Parameters: RepBase is simply a database of consensus sequences. It can be downloaded using wget, if you have an account.
 
 * Licensing: RepBase is proprietary, but Duke has a license to use! I have successfully uploaded the fasta and embl files for various TE analyses.
 
-* My Plan:
+* My Plan: I will use RepBase as a library to blast against to find TEs in unmapped reads.
 
 # Simulation Software
 ## RepeatModeler2 for automated genomic discovery of transposable element families 
