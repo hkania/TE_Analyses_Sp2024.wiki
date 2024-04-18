@@ -25,9 +25,24 @@
 * Description: This paper assembled and blasted unmapped reads to see what other biologically relevant data are in songbird sequences, including parasites. Especially relevant to my project is the Mapping and alignment of the DNA reads section. This team uses the Abyss assembler. I will consider using Megahit as an alternative assembler. 
 
 # Unmapped Read Software
+## Trimmomatic:
+* Paper link: https://academic.oup.com/bioinformatics/article/30/15/2114/2390096
+
+* Software link: https://github.com/timflutre/trimmomatic
+
+* Description: Trimmomatic is a trimming tool for working with short-read Illumina data.
+
+* Operating Parameters: Can be used as a package on the cluster! Requires Java 1.5+
+
+* Licensing: GPL-3.0 license, explanation of the license [here](https://gist.github.com/kn9ts/cbe95340d29fc1aaeaa5dd5c059d2e60).
+
+* My Plan: I will use trimmomatic to trim the unmapped reads prior to assembling with MEGAHIT.
+
 ## MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph 
 
 * Paper link: https://academic.oup.com/bioinformatics/article/31/10/1674/177884    
+
+* Software link: https://github.com/voutcn/megahit
 
 * Description: MEGAHIT is an assembler used for metagenomics. Elise Paietta in my lab uses Megahit for identifying virus genomes. Since TEs are small and can be virus-like, this may be a good option. 
 
@@ -35,7 +50,7 @@
 
 * Licensing: [GPL-3.0 license](https://github.com/voutcn/megahit?tab=GPL-3.0-1-ov-file#); explanation of the license [here](https://gist.github.com/kn9ts/cbe95340d29fc1aaeaa5dd5c059d2e60).
 
-* My Plan: I will use MEGAHIT to assembly my unmapped reads into larger contigs. 
+* My Plan: I will use MEGAHIT to assembly my unmapped reads into larger contigs.
 
 ## RepBase
 * Link to Repbase: https://www.girinst.org/repbase/
