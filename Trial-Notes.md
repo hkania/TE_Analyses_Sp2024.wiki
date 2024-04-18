@@ -24,6 +24,12 @@
 ## April 2, 2024
 * For the .py script (https://github.com/IOB-Muenster/denovoTE-eval/blob/main/random_sequence_TEs.py) lines 52-61 are where to specify the 'random sequence.' The challenge will be to remove this random generation and simply input the TEs.
 
+## April 11, 2024
+* Added Garlic software to the cluster
+  * Path `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4`
+* May need to replace Repbase EMBL with the one configured for RepeatMasker, currently is regual EMBL
+  * If this is the case, will need to edit the createFakeSequence.pl script in bin
+
 ## April 17, 2024
 * Ran out of space for conda environments, so set up a group miniconda.
   * This is now the base conda upon opening the terminal.
