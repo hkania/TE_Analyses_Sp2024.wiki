@@ -74,7 +74,6 @@ Data formats and metadata -- what standard data formats are relevant to your wor
 
 ## Software
 See [Reference Literature, Datasets, & Software](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature,-Datasets,-&-Software)
-Major software tools and/or pipelines -- provide names and brief descriptions of the major software tools you anticipate using and what they do / accomplish as it relates to your goals. What operating systems do these tools run on? Do they have special requirements in terms of computing hardware? What are the licensing terms? If the software is commercial, what sort of funds will be necessary to license their use?
 
 <details>
   <summary>Details</summary>
@@ -122,7 +121,19 @@ Major software tools and/or pipelines -- provide names and brief descriptions of
 Computing needs -- What are your estimates of requirements of disk space, memory, CPU time? Can it run on a laptop? Can it run on a workstation in your lab? Does it need to run on a cluster? Does it need GPUs?
 
 ## Workflow Organization & Reproducibility
-Workflow organization, reproducibility, and backups -- what sort of organizational structure will you adopt? Propose a basic file structure you consider appropriate for the task. How will you make your analyses reproducible? What are your plans for making code available to your lab, or the broader scientific community at the time of publication? What are your plans for backups?
+
+* For this project, I organized a [GitHub repository](https://github.com/hkania/TE_Analyses_Sp2024) to store important scripts and text files as well as example inputs and outputs. 
+
+  * The [unmapped_reads directory](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/unmapped_reads) contains all subdirectories associated with the project. There is a subdirectory for each pipeline used - TE_blast, abyss_unmapped, and megahit - as well as a subdirectory containing example data and outputs. There is a metadata file as well. 
+    * See [unmapped_reads/README.md](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/unmapped_reads/README.md) for a longer description of the organizational structure within each subdirectory. This file will help with reproducibility when I run the analyses in the future, and for other users to easily follow along.
+
+* The [repository wiki](https://github.com/hkania/TE_Analyses_Sp2024/wiki) includes a [Workflows page](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Workflows) that outlines procedures for running the associated scripts and descriptions about the importance of each step.
+  * The page includes [general workflows](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Workflows#general-workflows) full of helpful tips and tricks to make working on the cluster easier in the future. 
+* Another page, [Trial Notes](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Trial-Notes) keeps track of my progress, decisions, and potential reversions as I work through different pipelines.
+
+* Backups: I plan to use the GitHub repository to upload files as they change. This will allow for version control as well as back-ups in case something goes wrong. So, I effectively have a copy of everything on the cluster and a copy on GitHub. The raw data is backed-up every 2 weeks on the cluster, as it it housed in our lab directory.
+
+* Sharing: I intend to share this repository with the lab once I complete the analyses. Associated files are annotated well with comments to help users in the future. All details associated with this repository will be shared upon publication, and/or moved to another platform that the publication uses.
 
 ## Branching Points
 Branch points and decision points -- will you have branch points or decision points in your workflow? What sort of data validation is necessary at key steps in your workflow? Are the outputs at intermediate steps likely to have a major impact on follow-up experiments or determining whether you'll pursue the project further?
