@@ -1,7 +1,8 @@
-Below is the final project overview for Hannah Kania, BIO724D_Spring2024.
+# Final project overview 
+* Author: Hannah Kania, 
+* Course: BIO724D_Spring2024
 
-Expandable **Details** sections include relevant information verbatim from associated links. 
-* For example, the **Details** arrow within the Background & Challenge section includes the paragraphs from the Repository README linked directly above.
+> _NOTE_ Expandable **Details** sections include relevant information verbatim from associated links. For example, the **Details** arrow within the Background & Challenge section includes the paragraphs from the Repository README linked directly above.
  
 ## Background & Challenge
 See Repository [README.md](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/README.md) 
@@ -70,8 +71,6 @@ Metadata associated with the scripts used are held within folders for each step.
 * See [/unmapped_reads/megahit/metadata](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/unmapped_reads/megahit/metadata) for metadata associated with running my trimmomatic and megahit scripts.
 * See [/unmapped_reads/TE_blast/metadata](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/unmapped_reads/TE_blast/metadata) for metadata associated with running my blastn+ script.
 
-Data formats and metadata -- what standard data formats are relevant to your workflow? What types of metadata will be important to incorporate into your analyses?
-
 ## Software
 See [Reference Literature, Datasets, & Software](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Reference-Literature,-Datasets,-&-Software)
 
@@ -118,7 +117,12 @@ See [Reference Literature, Datasets, & Software](https://github.com/hkania/TE_An
 </details>
 
 ## Computing Needs
-Computing needs -- What are your estimates of requirements of disk space, memory, CPU time? Can it run on a laptop? Can it run on a workstation in your lab? Does it need to run on a cluster? Does it need GPUs?
+* The unmapped reads pipeline I developed is completed entirely on the Duke Compute Cluster.
+  * This is because the fastq files are stored on the cluster, and in total they take up almost 1T of space. Therefore, I am unable to run these tasks on my personal laptop.
+* I am not confident in my ability to gauge how much CPU time I will need to run tasks on the cluster. Here are my approximate runtimes so far.
+  * The trimmomatic process took about 10 minutes for all 96 unmapped read samples.
+  * The MEGAHIT process took about 45 minutes for all 96 unmapped read samples.
+  * The BLAST process took about a minute total for all 96 unmapped read samples.
 
 ## Workflow Organization & Reproducibility
 
@@ -136,10 +140,34 @@ Computing needs -- What are your estimates of requirements of disk space, memory
 * Sharing: I intend to share this repository with the lab once I complete the analyses. Associated files are annotated well with comments to help users in the future. All details associated with this repository will be shared upon publication, and/or moved to another platform that the publication uses.
 
 ## Branching Points
-Branch points and decision points -- will you have branch points or decision points in your workflow? What sort of data validation is necessary at key steps in your workflow? Are the outputs at intermediate steps likely to have a major impact on follow-up experiments or determining whether you'll pursue the project further?
+* The first branching point I encountered was which assembler to use. I tried a few on a couple of samples, and MEGAHIT outperformed ABYSS.
+  * In the future, I would also like to try SPADES.
+* One branching/decision point is whether or not to pursue the project further. So far, I have performed BLAST against RepBase, but it is possible that there is other relevant biological data within the unmapped reads.
+  * I am considering performing BLAST against the NCBI nt database and/or my personal mouse lemur TE database, which includes non-curated elements.
+  * I am also considering performing de-novo TE identification with a few of the higher quality unmapped read samples.
+    * This is because some of the samples come from species that have no TE database, and thus no representation on RepBase.
+* Future directions: We will have another sequencing run with 86 completely wild samples collected in 2023. I will use the unmapped reads pipeline again, and will also test the SPADES assembler.
+  * My intuition is that with better quality, newer samples, I will recover better contigs and more biological data in the unmapped reads!
 
 ## Visualizations
-Visualization -- What sort of plots and figures do you anticipate making? Are these easily accomplished in R and/or Python? Will you need to generate new types of figures or data representations?
+* I plan to make some plots in R, and if necessary in Python. However, I am still toying with the data, and I am unsure what would be the best visualization techniques.
+* Visualization ideas: 
+  * A) A plot showing the distribution and quality of unmapped reads across samples. Example: Fig. 1 from Laine, V.N., Gossmann, T.I., van Oers, K. et al. Exploring the unmapped DNA and RNA reads in a songbird genome. BMC Genomics 20, 19 (2019). https://doi.org/10.1186/s12864-018-5378-2 
+
+> ![](https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs12864-018-5378-2/MediaObjects/12864_2018_5378_Fig1_HTML.png?as=webp) 
+
+  * B) A workflow chart for reproducibility. Example: Fig. 4 from Laine, V.N., Gossmann, T.I., van Oers, K. et al. Exploring the unmapped DNA and RNA reads in a songbird genome. BMC Genomics 20, 19 (2019). https://doi.org/10.1186/s12864-018-5378-2 
+
+> ![](https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs12864-018-5378-2/MediaObjects/12864_2018_5378_Fig4_HTML.png?as=webp) 
+
+  * C) A visualization of TEs that are shared across samples and which ones (unsure how I will do this yet).
 
 ## Statistics
-Statistical and computational concepts you'll need to understand to interpret the results -- How will you know if your results make sense? What are your gut checks? What sort of standards and controls will you employ to evaluate not only the quality of data but also correctness of results? Do you plan to do any statistical modeling? Machine learning? Do you currently have the statistical expertise you anticipate you'll need?
+* To understand MEGAHIT results, I will need to learn how to interpret assembly metrics, including N50.
+* For understanding BLAST hits, I will need to learn how to interpret homology (% identity), e-values, and bit scores.
+  * I will also need to consider when I have confidence that a specific TE is or is not present. 
+    * For example, a 600bp hit with low e-value, high bit score, and 70% homology might mean that the query TE is not present in the sample, but that an uncrated TE within the same family is present and is just waiting to be identified and curated.
+* Overall, my statistical expertise is lacking, but I have plans to gain expertise!
+  * I plan to enroll in Paul's statistics course next spring.
+  * Excitingly, I will attend the Summer Institute in Statistical Genetics this May/June.
+* In all of my endeavors, I will keep this project, and others, in mind so I can apply statistical methods to my own research needs.
