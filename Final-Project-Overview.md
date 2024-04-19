@@ -131,7 +131,7 @@ See [Reference Literature, Datasets, & Software](https://github.com/hkania/TE_An
   * The [unmapped_reads directory](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/unmapped_reads) contains all subdirectories associated with the project. There is a subdirectory for each pipeline used - TE_blast, abyss_unmapped, and megahit - as well as a subdirectory containing example data and outputs. There is a metadata file as well. 
     * See [unmapped_reads/README.md](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/unmapped_reads/README.md) for a longer description of the organizational structure within each subdirectory. This file will help with reproducibility when I run the analyses in the future, and for other users to easily follow along.
 
-* The [repository wiki](https://github.com/hkania/TE_Analyses_Sp2024/wiki) includes a [Workflows page](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Workflows) that outlines procedures for running the associated scripts and descriptions about the importance of each step.
+* The [repository wiki](https://github.com/hkania/TE_Analyses_Sp2024/wiki) includes a [Workflows page](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Workflows) that will outline procedures for running the associated scripts and descriptions about the importance of each step. 
   * The page includes [general workflows](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Workflows#general-workflows) full of helpful tips and tricks to make working on the cluster easier in the future. 
 * Another page, [Trial Notes](https://github.com/hkania/TE_Analyses_Sp2024/wiki/Trial-Notes) keeps track of my progress, decisions, and potential reversions as I work through different pipelines.
 
