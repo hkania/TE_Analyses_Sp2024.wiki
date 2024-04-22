@@ -24,12 +24,6 @@
 ## April 2, 2024
 * For the .py script (https://github.com/IOB-Muenster/denovoTE-eval/blob/main/random_sequence_TEs.py) lines 52-61 are where to specify the 'random sequence.' The challenge will be to remove this random generation and simply input the TEs.
 
-## April 11, 2024
-* Added Garlic software to the cluster
-  * Path `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4`
-* May need to replace Repbase EMBL with the one configured for RepeatMasker, currently is regual EMBL
-  * If this is the case, will need to edit the createFakeSequence.pl script in bin
-
 ## April 17, 2024
 * Ran out of space for conda environments, so set up a group miniconda.
   * This is now the base conda upon opening the terminal.
@@ -37,3 +31,12 @@
   * `conda deactivate`
   * `source /hpc/home/hpk4/miniconda3/etc/profile.d/conda.sh`
   * `conda activate xxx`
+
+## April 18, 2024
+* EDTA files are located in the share folder of the EDTA environment
+* Tested EDTA following the [github instructions](https://github.com/oushujun/EDTA?tab=readme-ov-file#testing)
+  * Gave error with LTR retriever version 2.9.4 (known, need to update based on [this thread](https://github.com/oushujun/EDTA/issues/420))
+  * Error: `Invalid value for shared scalar at /hpc/group/yoderlab/hpk4/miniconda3/envs/EDTA/share/LTR_retriever/bin/LTR.identifier.pl line 114, <ANNO> line 11.`
+* Updated LTR_retriever in the conda environment to version 2.9.9 `conda update LTR_retriever` 
+  * This also downgraded repeatmasker to 4.1.2
+  * Superseded repeatmodler and certifi to new channels
