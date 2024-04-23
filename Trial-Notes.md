@@ -46,4 +46,5 @@
 * `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatModeler-2.0.3/BuildDatabase -name dm3_test dm3_test_out_sequence_nest.fasta`
 * Helpful page: https://bioinformaticsworkbook.org/dataAnalysis/ComparativeGenomics/RepeatModeler_RepeatMasker.html#gsc.tab=0
 * Helpful page: https://darencard.net/blog/2022-07-09-genome-repeat-annotation/
+* chmod change file permission so everyone can do anything
 
