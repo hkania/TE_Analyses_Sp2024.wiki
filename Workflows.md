@@ -152,3 +152,8 @@
 * For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
   * Find an example script [here](LINK), and edit it to match each simulated genome.
   * Alternative, you could try saving time to submit one job that will perform EDTA on all of the genomes by writing a bash script that would submit the EDTA script for each genome at once. There are resources online if you'd like to try this challenge!
+
+
+`cp /cwork/hpk4/python_test/config.yml .`
+`cp /cwork/hpk4/python_test/repeats.fa .`
+`cp /cwork/hpk4/python_test/repeats_list .`
