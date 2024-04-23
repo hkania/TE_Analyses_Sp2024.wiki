@@ -105,6 +105,7 @@
 
 * In each folder, you need to make a new config.yml, pointing to the background sequence fasta, fasta_list, and repeats.fa file within the same folder
   * These files are expected by the scripts to be in the same folder as your symbolic link
+  * For the repeat files, you can go to RepBase to obtain different TE types from your organisms. RepBase is curated! It is free through Duke, and you can make your own files with those fasta sequences! 
 
 * You must activate the conda environment to run the script
 
