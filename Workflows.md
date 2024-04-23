@@ -109,6 +109,8 @@
 
 * You must activate the conda environment to run the script
 
+`conda deactivate`
+
 `source /hpc/group/yoderlab/hpk4/miniconda3/etc/profile.d/conda.sh`
 
 `conda activate TE_simulations`
@@ -132,7 +134,7 @@
 * When submitting a script, type `sbatch script.sh`
 
 * For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
-  * Find an example script [here](LINK), and edit it to match each simulated genome.
+  * Find an example script [here](https://github.com/sierraseifert/TE_Hannah_Sierra/blob/hkania_files/earlgrey_lem_cat.sh), and edit it to match each simulated genome.
   * Alternative, you could try saving time to submit one job that will perform earlgrey on all of the genomes by writing a bash script that would submit the earlgrey script for each genome at once. There are resources online if you'd like to try this challenge!
 
 ### Commands for RepeatModeler
@@ -151,9 +153,5 @@
 
 * For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
   * Find an example script [here](LINK), and edit it to match each simulated genome.
+    * There is no script yet!!
   * Alternative, you could try saving time to submit one job that will perform EDTA on all of the genomes by writing a bash script that would submit the EDTA script for each genome at once. There are resources online if you'd like to try this challenge!
-
-
-`cp /datacommons/yoderlab/users/hkania/config.yml .`
-`cp /cwork/hpk4/python_test/repeats.fa .`
-`cp /cwork/hpk4/python_test/repeats_list .`
