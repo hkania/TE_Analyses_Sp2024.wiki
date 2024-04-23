@@ -40,3 +40,8 @@
 * Updated LTR_retriever in the conda environment to version 2.9.9 `conda update LTR_retriever` 
   * This also downgraded repeatmasker to 4.1.2
   * Superseded repeatmodler and certifi to new channels
+
+
+## April 23
+* `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatModeler-2.0.3/BuildDatabase -name dm3_test dm3_test_out_sequence_nest.fasta`
+
