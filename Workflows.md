@@ -83,6 +83,7 @@
   * If it worked properly, you should run into no errors and 6 new files with the output prefix should appear in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4`
 
 `perl bin/createFakeSequence.pl -m (Org) -s (size, 10000 for 10kb) -o (prefix for the output files, output_prefix) --no_repeats`
+  * MAKE SURE TO CHECK THE .inserts FILE DOES NOT HAVE ANYTHING IN IT
 
 * You will want to move the new files to a folder that works for you using `mv output_prefix* path_to_folder_of_interest/`
   * I recommend moving it to `/cwork/(your netID)/simulations/garlic/(species)/(simulation_#)`
