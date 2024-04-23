@@ -74,7 +74,7 @@
 `cd /datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4`
 
 * To generate a new model (ie. a species to build simulated genomes from) run these commands from the path above
-  * You will need to change the Org to a specific organism from this website (for example, drosophila melanogaster dm3)
+  * You will need to change the Org to a specific organism from [this website](http://hgdownload.cse.ucsc.edu/downloads.html) (for example, drosophila melanogaster dm3)
   * If it worked properly, you should run into no errors, and a new folder within `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/data/(Org)`
 
 `perl bin/createModel.pl -v -m (Org)`
