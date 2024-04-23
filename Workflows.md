@@ -127,6 +127,8 @@
 
 `conda activate earlgrey`
 
+* When submitting a script, type `sbatch script.sh`
+
 * For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
   * Find an example script [here](LINK), and edit it to match each simulated genome.
   * Alternative, you could try saving time to submit one job that will perform earlgrey on all of the genomes by writing a bash script that would submit the earlgrey script for each genome at once. There are resources online if you'd like to try this challenge!
