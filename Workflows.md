@@ -140,7 +140,7 @@
 `cd /hpc/group/yoderlab/hpk4/repeat_modeler/RepeatModeler-2.0.3`
 
 * For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
-  * Find an example script [here](LINK), and edit it to match each simulated genome.
+  * Find an example script [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/repeat_modeler_example.sh), and edit it to match each simulated genome.
   * Alternative, you could try saving time to submit one job that will perform RepeatModeler on all of the genomes by writing a bash script that would submit the RepeatModeler script for each genome at once. There are resources online if you'd like to try this challenge!
 
 ### Commands for EDTA
