@@ -115,7 +115,7 @@
 
 * Run the script to generate a new sequence
 
-`python TE_script.py`
+`python andom_sequence_TEs.py`
 
 * Run the script to generate nested TEs
 
