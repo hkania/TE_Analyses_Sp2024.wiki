@@ -92,13 +92,13 @@
 * Next, we need to add in TEs of interest to the background sequence.
   * The .py script is located at this path
 
-`cd /datacommons/yoderlab/programs/TE_simulation_software/new_python_script_04172024.py`
+`cd /datacommons/yoderlab/programs/TE_simulation_software/random_sequence_TEs.py`
 
 * You should make a new folder for each species simulation that includes all of the background sequences, fasta_list files, and repeats.fa files
   * I recommend something like this /cwork/(your netID)/simulations/add_TEs/(species)/(simulation_#)
   * Make a symbolic link to each python script in your new folder
 
-`ln -s /datacommons/yoderlab/programs/TE_simulation_software/new_python_script_04172024.py TE_script.py`
+`ln -s /datacommons/yoderlab/programs/TE_simulation_software/random_sequence_TEs.py`
 
 `ln -s /datacommons/yoderlab/programs/TE_simulation_software/random_nest_TEs.py nest_TE.py`
 
