@@ -48,3 +48,26 @@
 * Helpful page: https://darencard.net/blog/2022-07-09-genome-repeat-annotation/
 * chmod change file permission so everyone can do anything
 
+## May 29, 2024
+### Attempted to build a model using a newer drosophila genome from UCSC
+#### Attempt 1
+* used these commands to upload the corresponding files and to run the Garlic script to generate the model:
+
+  * from `/cwork/hpk4/genome_UCSC_test/dm6`: 
+    * `wget [file]`
+    * Files are: https://hgdownload.soe.ucsc.edu/goldenPath/dm6/bigZips/(xxx)
+      * dm6.fa.out.gz, dm6.trf.bed.gz, dm6.fa.out.gz (not the right one!), & /genes/dm6.ensGene.gtf.gz
+
+  * from `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/`: 
+    * `perl bin/createModel.pl -v -m dros6 -f /cwork/hpk4/genome_UCSC_test/dm6/dm6.fa -r /cwork/hpk4/genome_UCSC_test/dm6/dm6.fa.out -t /cwork/hpk4/genome_UCSC_test/dm6/dm6.trf.bed -g /cwork/hpk4/genome_UCSC_test/dm6/dm6.ensGene.gtf`
+
+* returned errors: `Argument "LINE/R1" isn't numeric in subtraction (-) at bin/createModel.pl line 927.`
+* Found that the newer repeat masker files are not alignment files like the ones used by the program. 
+
+#### Attempt 2
+* Located the correct file at https://www.repeatmasker.org/species/dm.html
+  * URL: https://www.repeatmasker.org/genomes/dm6/RepeatMasker-rm406-dfam2.0/dm6.fa.align.gz
+* Attempted to build the model again using this command in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/`
+  * `perl bin/createModel.pl -v -m dros6 -f /cwork/hpk4/genome_UCSC_test/dm6/dm6.fa -r /cwork/hpk4/genome_UCSC_test/dm6/dm6.fa.align -t /cwork/hpk4/genome_UCSC_test/dm6/dm6.trf.bed -g /cwork/hpk4/genome_UCSC_test/dm6/dm6.ensGene.gtf`
+
+* **THIS WORKED!**
