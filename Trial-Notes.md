@@ -71,3 +71,24 @@
   * `perl bin/createModel.pl -v -m dros6 -f /cwork/hpk4/genome_UCSC_test/dm6/dm6.fa -r /cwork/hpk4/genome_UCSC_test/dm6/dm6.fa.align -t /cwork/hpk4/genome_UCSC_test/dm6/dm6.trf.bed -g /cwork/hpk4/genome_UCSC_test/dm6/dm6.ensGene.gtf`
 
 * **THIS WORKED!**
+
+## June 1, 2024
+* Started on adding additional models to Garlic
+  * hg38 (human)
+    * Process killed --> need to restart it or figure out how to start where left off 
+    * ` analyzing sequence chr3_KI270777v1_alt
+    analyzing sequence chr14_KI270845v1_alt
+    analyzing sequence chr14_KI270724v1_random
+    analyzing sequence chr17_KI270908v1_alt
+    analyzing sequence chrUn_KI270393v1
+writing k-mer profile in "hum38.kmer.K4.W1000.data"
+writing GC transitions in "hum38.GCt.W1000.data"
+Creating the repeats table
+profiling repeats
+reading coordinates for genes
+  parsing TRF files
+  Profiled 377095 simple repeats
+  parsing RepeatMasker align file
+Killed
+`
+  * myoluc2 (microbat)
