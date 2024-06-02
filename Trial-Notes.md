@@ -75,7 +75,7 @@
 ## June 1, 2024
 * Started on adding additional models to Garlic
   * hg38 (human)
-    * Process killed --> need to restart it or figure out how to start where left off 
+    * Process killed --> interactive session ran out of memory
     * ` analyzing sequence chr3_KI270777v1_alt
     analyzing sequence chr14_KI270845v1_alt
     analyzing sequence chr14_KI270724v1_random
@@ -91,4 +91,5 @@ reading coordinates for genes
   parsing RepeatMasker align file
 Killed
 `
-  * myoluc2 (microbat)
+    * Finished model using sbatch on perl command, now ready to go! In /data as `hum38`
+  * myoluc2 (microbat) --> uploaded necessary files
