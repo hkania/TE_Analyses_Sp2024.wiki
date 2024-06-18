@@ -93,3 +93,9 @@ Killed
 `
     * Finished model using sbatch on perl command, now ready to go! In /data as `hum38`
   * myoluc2 (microbat) --> uploaded necessary files
+
+## June 18, 2024
+* After reading benchmarking papers, realized that GARLIC bases the resulting fake sequences on a lot of biological data. Wanted to test output parameters to optimize file types for sequence analysis.
+  * In Garlic1.4 folder, ran the following command to generate multiple sequences in one go with resulting alignment file that includes relevant information about how each TE inserted changes the sequence. (NOTE: there are not specifics for optimizing types of TE changes, so the python script would need to be used to include specific instances instead of random generations)
+    * `perl bin/createFakeSequence.pl -m dros6 -s 100000000 -o test_dm6_jun18_100Mb -v -N 3 --align --write_base`
+    * can be found as `dros6_test_100Mb.sh` in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/scripts`
