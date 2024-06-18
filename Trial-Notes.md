@@ -99,3 +99,14 @@ Killed
   * In Garlic1.4 folder, ran the following command to generate multiple sequences in one go with resulting alignment file that includes relevant information about how each TE inserted changes the sequence. (NOTE: there are not specifics for optimizing types of TE changes, so the python script would need to be used to include specific instances instead of random generations)
     * `perl bin/createFakeSequence.pl -m dros6 -s 100000000 -o test_dm6_jun18_100Mb -v -N 3 --align --write_base`
     * can be found as `dros6_test_100Mb.sh` in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/scripts`
+* Details on job:
+`Job ID: 11405994
+Cluster: dcc
+User/Group: hpk4/dukeusers
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:31:12
+CPU Efficiency: 99.10% of 00:31:29 core-walltime
+Job Wall-clock time: 00:31:29
+Memory Utilized: 1.33 GB
+Memory Efficiency: 13.33% of 10.00 GB`
