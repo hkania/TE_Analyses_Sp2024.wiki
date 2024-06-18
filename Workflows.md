@@ -30,6 +30,9 @@
 
 `du -sh directory` returns the size of the specified folder only
 
+## Checking Job Attributes
+`seff (JOBNUM)`
+
 ## Unmapped Reads Workflow
 * Packages/Software Needed
   * Abyss (Bioconda)
