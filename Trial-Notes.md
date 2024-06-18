@@ -110,3 +110,15 @@ CPU Efficiency: 99.10% of 00:31:29 core-walltime
 Job Wall-clock time: 00:31:29
 Memory Utilized: 1.33 GB
 Memory Efficiency: 13.33% of 10.00 GB`
+
+* Submitted scripts to generate 10 sequences of 100Mb each for D.mel 6, Human 38, and MyoLuc 2
+  * Uploaded scripts to github repository folder
+
+* Started to build RepeatMasker files for sacCer3 genome to try to build a Garlic model for this species
+  * IMPORTANT NOTE: **THIS MEANS SCER WILL BE WITH A NEWER VERSION OF REPEATMASKER AND DIFFERENT DATABASE, THINK ABOUT MAKING ALL GENOMES THE SAME RM VERSION**
+  * `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatMasker/RepeatMasker -pa 16 -s -a chromFa/chrII.fa`
+
+  * All RepeatMasker files were generated, but resulting model was incorrect and did not map the repeats.
+    * Tried concatenating the files into one as the submission for the repeat file, seems to have worked yet there are errors called for undefined variables (could this be because the GC content is so low in yeast?)
+    * See error file at this path: `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/log` file `garlic_build_sacCerTOT2.err`
+  * Ran a test for 100Mb of sacCer sequence (should compare to real sequence to see how different it is) --> inside of Garlic program
