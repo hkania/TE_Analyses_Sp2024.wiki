@@ -114,3 +114,7 @@
 * Licensing:
 
 * My Plan:
+
+## RepeatMasker 
+
+* Link to manual: https://www.animalgenome.org/bioinfo/resources/manuals/RepeatMasker.html
