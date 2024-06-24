@@ -122,3 +122,22 @@ Memory Efficiency: 13.33% of 10.00 GB`
     * Tried concatenating the files into one as the submission for the repeat file, seems to have worked yet there are errors called for undefined variables (could this be because the GC content is so low in yeast?)
     * See error file at this path: `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/log` file `garlic_build_sacCerTOT2.err`
   * Ran a test for 100Mb of sacCer sequence (should compare to real sequence to see how different it is) --> inside of Garlic program
+
+## June 24, 2024
+
+* Decided to run newer RepeatMasker with Dfam library on Drosophila genome to have two Drosophila datasets to compare the outputs of Garlic and false positive/negative rates when building models with different RepeatMasker configurations
+  * `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatMasker/RepeatMasker -pa 16 -s -a dm6.RM.fa` *Generating new repeatmasker align file*
+  * `` *Making second model with GARLIC*
+  * `` *Generating second set of 10 100Mb sequences from Drosophila*
+
+* Started to obtain relevant information for Rice genome simulations
+  * Need to file convert
+    * Here are links to the UCSC version of the OrySat genome: 
+      * https://hgdownload.soe.ucsc.edu/hubs/GCF/001/433/935/GCF_001433935.1/html/
+      * https://hgdownload.soe.ucsc.edu/hubs/plants/index.html
+      * https://genome.ucsc.edu/cgi-bin/hgTables
+      * http://rice.uga.edu/home_news.shtml
+    * `wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/bigBedToBed`
+    * `chmod a+x bigBedToBed`
+      * For more help: https://genome.ucsc.edu/goldenPath/help/bigBed.html
+    
