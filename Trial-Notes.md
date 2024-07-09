@@ -140,10 +140,14 @@ Memory Efficiency: 13.33% of 10.00 GB`
     * `wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/bigBedToBed`
     * `chmod a+x bigBedToBed`
       * For more help: https://genome.ucsc.edu/goldenPath/help/bigBed.html
+      * To run: in the folder with the executable, type `./bigBedToBed file.bb output.bed`
    
 ## July 9, 2024
 
-* Started to work on OrySat genome --> have the fasta, fasta broken into chromosomes, and simple repeats file. Need to generate RM file. Working on updating RM and RM2 using this website ().
+* Started to work on OrySat genome --> have the fasta, fasta broken into chromosomes, and simple repeats file. Need to generate RM file. Working on updating RM and RM2 using [this website](https://darencard.net/blog/2022-10-13-install-repeat-modeler-masker/).
   * Note: I removed the older versions of both and will need to retest them now! Hopefully this will also help with the drosophila RM and saccharomyces RM.
   * Will also need to see if I can get a newer version of RepBase incorporated.
   * Will likely need to use the OrySat repeat database with RM to generate the model. Could also consider doing this for Sacc. and Dros.
+
+* Next steps: need to finish the OrySat genome and build the model. Need to re-build the SacCer model and an additional Dros6 model. Plan out the comparisons. Remove 5 sequences from each of the simulations already generated. Then start running!
+  * For the conference, we can already look at questions about length of sequence and species. If possible, it would be great to say something about read-type, so aim for next week is to figure out that process!
