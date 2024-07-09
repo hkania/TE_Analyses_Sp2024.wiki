@@ -149,5 +149,5 @@ Memory Efficiency: 13.33% of 10.00 GB`
   * Will also need to see if I can get a newer version of RepBase incorporated.
   * Will likely need to use the OrySat repeat database with RM to generate the model. Could also consider doing this for Sacc. and Dros.
 
-* Next steps: need to finish the OrySat genome and build the model. Need to re-build the SacCer model and an additional Dros6 model. Plan out the comparisons. Remove 5 sequences from each of the simulations already generated. Then start running!
+* Next steps: Need to finsih building RM and RM2. Start with unpacking dfam (https://www.repeatmasker.org/RepeatMasker/, Install step 3). Need to finish the OrySat genome and build the model. Need to re-build the SacCer model and an additional Dros6 model. Plan out the comparisons. Remove 5 sequences from each of the simulations already generated. Then start running!
   * For the conference, we can already look at questions about length of sequence and species. If possible, it would be great to say something about read-type, so aim for next week is to figure out that process!
