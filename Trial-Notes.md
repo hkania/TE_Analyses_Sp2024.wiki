@@ -140,4 +140,10 @@ Memory Efficiency: 13.33% of 10.00 GB`
     * `wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/bigBedToBed`
     * `chmod a+x bigBedToBed`
       * For more help: https://genome.ucsc.edu/goldenPath/help/bigBed.html
-    
+   
+## July 9, 2024
+
+* Started to work on OrySat genome --> have the fasta, fasta broken into chromosomes, and simple repeats file. Need to generate RM file. Working on updating RM and RM2 using this website ().
+  * Note: I removed the older versions of both and will need to retest them now! Hopefully this will also help with the drosophila RM and saccharomyces RM.
+  * Will also need to see if I can get a newer version of RepBase incorporated.
+  * Will likely need to use the OrySat repeat database with RM to generate the model. Could also consider doing this for Sacc. and Dros.
