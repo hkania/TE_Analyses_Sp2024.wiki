@@ -151,3 +151,16 @@ Memory Efficiency: 13.33% of 10.00 GB`
 
 * Next steps: Need to finsih building RM and RM2. Start with unpacking dfam (https://www.repeatmasker.org/RepeatMasker/, Install step 3). Need to finish the OrySat genome and build the model. Need to re-build the SacCer model and an additional Dros6 model. Plan out the comparisons. Remove 5 sequences from each of the simulations already generated. Then start running!
   * For the conference, we can already look at questions about length of sequence and species. If possible, it would be great to say something about read-type, so aim for next week is to figure out that process!
+
+
+## July 10, 2024
+
+* Updated RM and RM2 by following the set up steps on RM website and Darren Card website.
+  * Dfam 3.8 and Repbase release from 2018
+  * Now I have RM 4.1.6 & RM2 2.0.5
+
+* Continued to work on the OrySat genome. Generated the RM align files by running repeatmasker with the `-lib` flag and `-s flag`.
+  * Made a full alignment file
+  * In order for Garlic to run, had to edit the simple repeats bed file to include 'trf' as the name for each repeat to mirror those on the UCSC site (ensGene format)
+
+Goal for tomorrow: finish OrySat model and start to simulate. Update Scer model with RM `-species fungi` flag and start simulations. Generate new Drosophila model with RM `-species drosophila` flag and start simulations. Map out models and tests on a piece of paper.
