@@ -118,3 +118,4 @@
 ## RepeatMasker 
 
 * Link to manual: https://www.animalgenome.org/bioinfo/resources/manuals/RepeatMasker.html
+* Link to GitHub associated help page: https://github.com/rmhubley/RepeatMasker/blob/master/repeatmasker.help
