@@ -9,6 +9,8 @@
   * `conda activate ncbi_datasets` 
   * `conda install -c conda-forge ncbi-datasets-cli`
   * Website for list of packages on bioconda and installation commands: https://bioconda.github.io/conda-package_index.html
+* Print full file paths for every file in directory
+`readlink -f file.txt`
 
 ## Connecting git to HPC command line
 * Helpful website for pushing files: https://gist.github.com/xirixiz/b6b0c6f4917ce17a90e00f9b60566278
