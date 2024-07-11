@@ -170,3 +170,5 @@ Goal for tomorrow: finish OrySat model and start to simulate. Update Scer model 
   * Maybe this is because I did not use the `-inv` flag? Decided to do a trial on chromosomeXV of the yeast genome with the `-inv` flag. 
     * This seemed to help that! Need to redo rice genome repeat masking and saccer genome repeat masking with the -inv flag on to see if that will make the model builds better!
 `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatMasker/RepeatMasker -s -a -inv -pa 16 -e rmblast chrXV.fa `
+
+* Re-ran script to mask SacCer chromosomes and OrySat chromosomes so I can build models once they are completed!
