@@ -164,3 +164,9 @@ Memory Efficiency: 13.33% of 10.00 GB`
   * In order for Garlic to run, had to edit the simple repeats bed file to include 'trf' as the name for each repeat to mirror those on the UCSC site (ensGene format)
 
 Goal for tomorrow: finish OrySat model and start to simulate. Update Scer model with RM `-species fungi` flag and start simulations. Generate new Drosophila model with RM `-species drosophila` flag and start simulations. Map out models and tests on a piece of paper.
+
+## July 11, 2024
+* Noticed that the garlic modeling for sacCer and OrySat had a lot of unbound variable once the repeat masker align files were starting to be used.
+  * Maybe this is because I did not use the `-inv` flag? Decided to do a trial on chromosomeXV of the yeast genome with the `-inv` flag. 
+    * This seemed to help that! Need to redo rice genome repeat masking and saccer genome repeat masking with the -inv flag on to see if that will make the model builds better!
+`/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatMasker/RepeatMasker -s -a -inv -pa 16 -e rmblast chrXV.fa `
