@@ -184,3 +184,14 @@ Goal for tomorrow: finish OrySat model and start to simulate. Update Scer model 
 
 * Tested to see how long it took to generate a 100Mb sequence from the OrySat model (likely similar to MyoLuc but potentially even longer)
   * Started by writing script `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/orysat_100Mb_test.sh`
+  * Needed 71GB of data!!
+  * `Job ID: 12611937
+Cluster: dcc
+User/Group: hpk4/dukeusers
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:17:31
+CPU Efficiency: 99.24% of 00:17:39 core-walltime
+Job Wall-clock time: 00:17:39
+Memory Utilized: 70.94 GB
+Memory Efficiency: 70.94% of 100.00 GB`
