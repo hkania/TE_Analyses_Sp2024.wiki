@@ -195,3 +195,7 @@ CPU Efficiency: 99.24% of 00:17:39 core-walltime
 Job Wall-clock time: 00:17:39
 Memory Utilized: 70.94 GB
 Memory Efficiency: 70.94% of 100.00 GB`
+
+* Ran RM on drosophila genome and generated another drosophila model (upload scripts later)
+* Finished 5 sequences for orysat model
+* Built new yeast model with RM outputs and generated 5 sequences for yeast model
