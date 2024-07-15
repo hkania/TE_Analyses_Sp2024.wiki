@@ -108,6 +108,7 @@
 
 ## Dfam
 * Link to Dfam: https://www.dfam.org/home
+* Dfam3.8 download link: https://www.dfam.org/releases/Dfam_3.8/families/FamDB/
 
 * Operating Parameters:
 
