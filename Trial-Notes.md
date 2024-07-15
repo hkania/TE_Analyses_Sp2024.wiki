@@ -172,3 +172,15 @@ Goal for tomorrow: finish OrySat model and start to simulate. Update Scer model 
 `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatMasker/RepeatMasker -s -a -inv -pa 16 -e rmblast chrXV.fa `
 
 * Re-ran script to mask SacCer chromosomes and OrySat chromosomes so I can build models once they are completed!
+
+## July 15, 2024
+* Tried to run RM on drosophila with species 'drosophila' but the error message explained that the FamDB downloaded partition 0 and no others. Needed to download partition 4 to get flies. Here is how I did that, especially in the case that other partitions are needed later.
+  * In work directory: `wget https://www.dfam.org/releases/Dfam_3.8/families/FamDB/dfam38_full.4.h5.gz`
+  * In work directory: `gunzip dfam38_full.4.h5.gz`
+  * In work directory: `mv dfam38_full.4.h5.gz /hpc/groups/yoderlab/hpk4/repeat_modeler/RepeatMasker/Libraries/famdb`
+  * In RepeatMasker folder: `srun -c 2 --pty bash -i`
+  * In RepeatMasker folder: `module load Perl/5.34.1-rhel8`
+  * In RepearMasker folder: `perl ./configure`
+
+* Tested to see how long it took to generate a 100Mb sequence from the OrySat model (likely similar to MyoLuc but potentially even longer)
+  * Started by writing script `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/orysat_100Mb_test.sh`
