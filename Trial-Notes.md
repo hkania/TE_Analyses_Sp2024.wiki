@@ -199,3 +199,7 @@ Memory Efficiency: 70.94% of 100.00 GB`
 * Ran RM on drosophila genome and generated another drosophila model (upload scripts later)
 * Finished 5 sequences for orysat model
 * Built new yeast model with RM outputs and generated 5 sequences for yeast model
+
+## July 16, 2024
+* Parsed the fastas into individual files for downstream analyses (including base fastas) and renamed files within Garlic program fake_fastas folder
+  * Finished dm6_RM, dm6, hg38, myoluc, orysat, & saccer
