@@ -203,3 +203,9 @@ Memory Efficiency: 70.94% of 100.00 GB`
 ## July 16, 2024
 * Parsed the fastas into individual files for downstream analyses (including base fastas) and renamed files within Garlic program fake_fastas folder
   * Finished dm6_RM, dm6, hg38, myoluc, orysat, & saccer
+
+## July 17, 2024
+* Made RepeatModeler script to test on an array of 2 fastas in the fake_fastas folder in the garlic program. See script information under /simulations/test and the example script for future use here.
+
+## July 18, 2024
+* Made EDTA script to test on an array of 2 fastas in the fake_fastas folder in the garlic program. See script information under /simulations/test and the example script for future use here.
