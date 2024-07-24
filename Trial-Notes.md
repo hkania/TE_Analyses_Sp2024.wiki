@@ -209,3 +209,11 @@ Memory Efficiency: 70.94% of 100.00 GB`
 
 ## July 18, 2024
 * Made EDTA script to test on an array of 2 fastas in the fake_fastas folder in the garlic program. See script information under /simulations/test and the example script for future use here.
+
+## July 23
+* Added updated EarlGrey4.4.0 environment to `hpc/group` conda. Tested using script to see if it worked on an input simulated genome.
+* Tested EDTA on two base fasta files to see how it worked with new SLURM parameters.
+* Sent remaining fastas and base fastas through RepeatModeler script. Need to save directories now as specific databases and run RepeatMasker on them. (Should build script for this!)
+
+## July 24, 2024
+* Editing EarlGrey4.4.0 to include the same RepeatMasker as our homemade RepeatModeler software to increase ability to compare the pipelines.
