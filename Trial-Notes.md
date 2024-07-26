@@ -220,3 +220,7 @@ Memory Efficiency: 70.94% of 100.00 GB`
 
 ## July 25, 2024
 * RepeatMasker update to earlgrey conda did not work correctly with RMblast in earlgrey --> configured with same RMblast as repeatmodeler2 in my hpc folder to see if this solves that incompatibility.
+
+## July 26, 2024
+* Submitted first test of array with EarlGrey (seems to be working!!)
+* Note: should generate symbolic links for the fastas so it does not store temp genome files in the Garlic1.4 folder
