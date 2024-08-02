@@ -229,3 +229,9 @@ Memory Efficiency: 70.94% of 100.00 GB`
 ## July 31, 2024
 * Finished EarlGrey submissions, some still in progress.
 * Made script for splitting insert files by artificial sequence. Next step is to parse into locations to generate gff files.
+
+## August 2, 2024
+* Realized the inserts file will be tricky to parse, especially for repeats which are nested. So, generated a script for splitting the log file for each model into the creation of each artificial sequence. It returns two files
+  * one which notes the entirety of the sequence's generation (noting GC content, evolution, etc) `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/log/split_art_logs/*log*.txt`
+  * and another that returns a list of each insert with the location in the artificial sequence. `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/log/split_art_logs/*inserts_list*.txt`
+* The next step will be tricky, as the nested sequences that are listed in the `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/log/split_art_logs/*inserts_list*.txt` file include the specific sequences of the repeat sequences that were inserted into the original specified insert, but not the original repeat's sequence nor any way of specifying which regions correspond to which base pairs in the final sequence.
