@@ -235,3 +235,7 @@ Memory Efficiency: 70.94% of 100.00 GB`
   * one which notes the entirety of the sequence's generation (noting GC content, evolution, etc) `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/log/split_art_logs/*log*.txt`
   * and another that returns a list of each insert with the location in the artificial sequence. `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/log/split_art_logs/*inserts_list*.txt`
 * The next step will be tricky, as the nested sequences that are listed in the `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/log/split_art_logs/*inserts_list*.txt` file include the specific sequences of the repeat sequences that were inserted into the original specified insert, but not the original repeat's sequence nor any way of specifying which regions correspond to which base pairs in the final sequence.
+
+## August 5, 2024
+* Added to the script to use awk to output a file with the inserts which are single copy, no additional inserts, and those that are nested.
+* Started to mess around with alignment software to see how to parse the nested sequences. The best so far is using blastn conda environment with the db defined by the individual sequences as in the brackets of the log file and the reference as the lowercase sequence found in the .inserts file. Need to write a script to derive this information.
