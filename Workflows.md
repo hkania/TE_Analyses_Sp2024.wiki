@@ -83,17 +83,57 @@
   * If it worked properly, you should run into no errors, and a new folder within `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/data/(Org)`
 
 `perl bin/createModel.pl -v -m (Org)`
+  * See example script [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/hg38.sh)
+  * Generated models can be found in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/data`
 
 * To generate a simulated sequence from that model, run these commands (note, there is no repeat content)
   * If it worked properly, you should run into no errors and 6 new files with the output prefix should appear in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4`
 
-`perl bin/createFakeSequence.pl -m (Org) -s (size, 10000 for 10kb) -o (prefix for the output files, output_prefix) --no_repeats`
+`perl bin/createFakeSequence.pl -m (Org) -s (size, 10000 for 10kb) -o (prefix for the output files, output_prefix) -v -N 10 --align --write_base`
   * MAKE SURE TO CHECK THE .inserts FILE DOES NOT HAVE ANYTHING IN IT
+  * Flags:
+    * `-v`: verbose, print the output (will go to the error file associated with the submission script)
+    * `-N 10`: generate 10 sequences, each of the specified length
+    * `--align`: write a file which includes the alignments of each repeat inserted into the artificial background sequence (will be used to benchmark the genomic positions of each insert to identify false positives/negatives down to individual base-pairs)
+    * `--write-base`: write a file with the base fasta which includes no repeats (will be used to test the pipelines on sequences lacking repeat content)
+  * See example script [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/dros6_100Mb_10.sh)
+  * Generated sequences can be found in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/fake_fastas`
 
-* You will want to move the new files to a folder that works for you using `mv output_prefix* path_to_folder_of_interest/`
-  * I recommend moving it to `/cwork/(your netID)/simulations/garlic/(species)/(simulation_#)`
+### Commands for SeqKit
+* The generated sequences will all be in one file
 
-### Commands for .py script
+### Commands for Earlgrey
+
+`source /hpc/home/hpk4/miniconda3/etc/profile.d/conda.sh`
+
+`conda activate earlgrey`
+
+* When submitting a script, type `sbatch script.sh`
+
+* For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
+  * Find an example script [here](https://github.com/sierraseifert/TE_Hannah_Sierra/blob/hkania_files/earlgrey_lem_cat.sh), and edit it to match each simulated genome.
+  * Alternative, you could try saving time to submit one job that will perform earlgrey on all of the genomes by writing a bash script that would submit the earlgrey script for each genome at once. There are resources online if you'd like to try this challenge!
+
+### Commands for RepeatModeler
+
+`cd /hpc/group/yoderlab/hpk4/repeat_modeler/RepeatModeler-2.0.3`
+
+* For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
+  * Find an example script [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/repeat_modeler_example.sh), and edit it to match each simulated genome.
+  * Alternative, you could try saving time to submit one job that will perform RepeatModeler on all of the genomes by writing a bash script that would submit the RepeatModeler script for each genome at once. There are resources online if you'd like to try this challenge!
+
+### Commands for EDTA
+
+`source /hpc/group/yoderlab/hpk4/miniconda3/etc/profile.d/conda.sh`
+
+`conda activate EDTA`
+
+* For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
+  * Find an example script [here](LINK), and edit it to match each simulated genome.
+    * There is no script yet!!
+  * Alternative, you could try saving time to submit one job that will perform EDTA on all of the genomes by writing a bash script that would submit the EDTA script for each genome at once. There are resources online if you'd like to try this challenge!
+
+### (Idle) Commands for .py script
 * Next, we need to add in TEs of interest to the background sequence.
   * The .py script is located at this path
 
@@ -129,34 +169,3 @@
 `python nest_TE.py`
 
 * Now the fasta is ready for benchmarking! It will be the file ending with _out_sequence_nest.fasta
-
-### Commands for Earlgrey
-
-`source /hpc/home/hpk4/miniconda3/etc/profile.d/conda.sh`
-
-`conda activate earlgrey`
-
-* When submitting a script, type `sbatch script.sh`
-
-* For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
-  * Find an example script [here](https://github.com/sierraseifert/TE_Hannah_Sierra/blob/hkania_files/earlgrey_lem_cat.sh), and edit it to match each simulated genome.
-  * Alternative, you could try saving time to submit one job that will perform earlgrey on all of the genomes by writing a bash script that would submit the earlgrey script for each genome at once. There are resources online if you'd like to try this challenge!
-
-### Commands for RepeatModeler
-
-`cd /hpc/group/yoderlab/hpk4/repeat_modeler/RepeatModeler-2.0.3`
-
-* For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
-  * Find an example script [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/repeat_modeler_example.sh), and edit it to match each simulated genome.
-  * Alternative, you could try saving time to submit one job that will perform RepeatModeler on all of the genomes by writing a bash script that would submit the RepeatModeler script for each genome at once. There are resources online if you'd like to try this challenge!
-
-### Commands for EDTA
-
-`source /hpc/group/yoderlab/hpk4/miniconda3/etc/profile.d/conda.sh`
-
-`conda activate EDTA`
-
-* For each simulated genome, you will want to submit a script using sbatch so you can let the program run while you do other things.
-  * Find an example script [here](LINK), and edit it to match each simulated genome.
-    * There is no script yet!!
-  * Alternative, you could try saving time to submit one job that will perform EDTA on all of the genomes by writing a bash script that would submit the EDTA script for each genome at once. There are resources online if you'd like to try this challenge!
