@@ -252,3 +252,12 @@ Memory Efficiency: 70.94% of 100.00 GB`
 1. Download short read from SRA
   * Load the SRA-toolkit: `module load SRA-Toolkit/3.0.0-rhel8`
   * Download the illumina reads from specific bioproject and biosample [here](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SAMEA13793103&o=acc_s%3Aa&s=ERR9466181): `fastq-dump --skip-technical --readids --read-filter pass --dumpbase --split-3 --clip --gzip ERR9466181`
+2. Stats
+  * Load FastQC module: `module load FastQC/0.11.7`
+    * Run fastqc on interactive node with `-c 4`: `fastqc -o fastqc/ -t 4 *.gz`
+3. Find adapter sequence
+  * Load BBMAP module: `module load BBMap/38.63`
+    * Run BBMAP: ` bbmerge.sh in1=ERR9466181_pass_1.fastq.gz in2=ERR9466181_pass_2.fastq.gz outa=fastqc/adapters.fa`
+4. Trim
+  * `conda activate trimmomatic`
+    * ``
