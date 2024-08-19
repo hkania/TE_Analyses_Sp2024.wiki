@@ -252,12 +252,13 @@ Memory Efficiency: 70.94% of 100.00 GB`
 1. Download short read from SRA
   * Load the SRA-toolkit: `module load SRA-Toolkit/3.0.0-rhel8`
   * Download the illumina reads from specific bioproject and biosample [here](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SAMEA13793103&o=acc_s%3Aa&s=ERR9466181): `fastq-dump --skip-technical --readids --read-filter pass --dumpbase --split-3 --clip --gzip ERR9466181`
+  * Other samples downloaded: SRR11906527 (short-reads) & SRR11906525 (long-reads ****SCRIPT)
 2. Stats
   * Load FastQC module: `module load FastQC/0.11.7`
     * Run fastqc on interactive node with `-c 4`: `fastqc -o fastqc/ -t 4 *.gz`
-3. Find adapter sequence
+3. Find adapter sequence (somewhat unnecessary as Illumina tech now has adapter sequences included in trimmomatic)
   * Load BBMAP module: `module load BBMap/38.63`
     * Run BBMAP: ` bbmerge.sh in1=ERR9466181_pass_1.fastq.gz in2=ERR9466181_pass_2.fastq.gz outa=fastqc/adapters.fa`
 4. Trim
   * `conda activate trimmomatic`
-    * ``
+    * `trimmomatic PE -threads 4 ERR9466181_pass_1.fastq.gz ERR9466181_pass_2.fastq.gz ERR9466181_pass_1_trimmed.fastq.gz ERR9466181_pass_1un_trimmed.fastq.gz ERR9466181_pass_2_trimmed.fastq.gz ERR9466181_pass_2un_trimmed.fastq.gz ILLUMINACLIP:/hpc/group/yoderlab/hpk4/miniconda3/envs/trimmomatic/share/trimmomatic-0.39-2/adapters/NexteraPE-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:50`
