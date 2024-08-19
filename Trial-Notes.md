@@ -239,3 +239,16 @@ Memory Efficiency: 70.94% of 100.00 GB`
 ## August 5, 2024
 * Added to the script to use awk to output a file with the inserts which are single copy, no additional inserts, and those that are nested.
 * Started to mess around with alignment software to see how to parse the nested sequences. The best so far is using blastn conda environment with the db defined by the individual sequences as in the brackets of the log file and the reference as the lowercase sequence found in the .inserts file. Need to write a script to derive this information.
+
+## Week of August 12, 2024
+* `/cwork/' directory is down!
+  * In the directory are scripts and temporary files for taking nested repeats and outputting their positions in the garlic genome(s).
+    * Need to run this pipeline on all genomes, and then next step is to specify where the full, initial repeat is (it will be the same repeat broken into various parts. Need a script for this!
+* In `/datacommons/yoderlab/users/garlic_gffs` there are gff files for all dm6 genomes that went through a second gff generation step that takes the single, non-nested repeats and specifies their location in the genome.
+  * Need to double check that they align correctly!
+
+## August 19, 2024
+* Starting on short versus long-reads pipeline. Need to download a WGS from D. melanogaster and the reference genome to assess the differences in program ability to detect TEs.
+1. Download short read from SRA
+  * Load the SRA-toolkit: `module load SRA-Toolkit/3.0.0-rhel8`
+  * Download the illumina reads from specific bioproject and biosample [here](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SAMEA13793103&o=acc_s%3Aa&s=ERR9466181): `fastq-dump --skip-technical --readids --read-filter pass --dumpbase --split-3 --clip --gzip ERR9466181`
