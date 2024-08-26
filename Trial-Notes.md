@@ -266,3 +266,9 @@ Memory Efficiency: 70.94% of 100.00 GB`
 ## August 26, 2024
 * Still working on mapping short and long-reads to the reference drosophila genome
 * Working on updating gff_generation script to be more generalized to facilitate quicker submission on the other 4 models (orysat will need to be considered in a different way since the generation was split instead of all in one go)
+* After running mapping script Minimap2 with PacBio reads, performed these commands in the `mapping_calling` conda environment of my home directory
+  * `samtools sort -o pacbio_aln.bam --write-index pacbio_aln.sam`: gives a bam file from a sam file
+  * `samtools bam2fq pacbio_aln.bam > pacbio_aln.fq`: gives a fastq file from a bam file
+  * `seqtk seq -A pacbio_aln.fq > pacbio_aln.fa`: gives a fasta file from a fastq file
+* Next steps are to run the mapped genomes through each pipeline and see how they compare to known repeat regions in the reference genome (must run this through each pipeline as well)
+* Also need to try pulling out known repeat regions following [this idea](https://www.seqanswers.com/forum/bioinformatics/bioinformatics-aa/34315-how-can-i-extract-the-reads-that-map-in-genomic-region).
