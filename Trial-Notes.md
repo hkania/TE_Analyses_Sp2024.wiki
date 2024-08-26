@@ -251,7 +251,7 @@ Memory Efficiency: 70.94% of 100.00 GB`
 * Starting on short versus long-reads pipeline. Need to download a WGS from D. melanogaster and the reference genome to assess the differences in program ability to detect TEs.
 1. Download short read from SRA
   * Load the SRA-toolkit: `module load SRA-Toolkit/3.0.0-rhel8`
-  * Download the illumina reads from specific bioproject and biosample [here](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SAMEA13793103&o=acc_s%3Aa&s=ERR9466181): `fastq-dump --skip-technical --readids --read-filter pass --dumpbase --split-3 --clip --gzip ERR9466181`
+  * Download the illumina reads from specific bioproject and biosample [here](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SAMEA13793103&o=acc_s%3Aa&s=ERR9466181): `fastq-dump --skip-technical --read-filter pass --dumpbase --split-3 --clip --gzip ERR9466181`
   * Other samples downloaded: SRR11906527 (short-reads) & SRR11906525 (long-reads ****SCRIPT)
 2. Stats
   * Load FastQC module: `module load FastQC/0.11.7`
@@ -262,3 +262,7 @@ Memory Efficiency: 70.94% of 100.00 GB`
 4. Trim
   * `conda activate trimmomatic`
     * `trimmomatic PE -threads 4 ERR9466181_pass_1.fastq.gz ERR9466181_pass_2.fastq.gz ERR9466181_pass_1_trimmed.fastq.gz ERR9466181_pass_1un_trimmed.fastq.gz ERR9466181_pass_2_trimmed.fastq.gz ERR9466181_pass_2un_trimmed.fastq.gz ILLUMINACLIP:/hpc/group/yoderlab/hpk4/miniconda3/envs/trimmomatic/share/trimmomatic-0.39-2/adapters/NexteraPE-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:50`
+
+## August 26, 2024
+* Still working on mapping short and long-reads to the reference drosophila genome
+* Working on updating gff_generation script to be more generalized to facilitate quicker submission on the other 4 models (orysat will need to be considered in a different way since the generation was split instead of all in one go)
