@@ -280,3 +280,4 @@ Memory Efficiency: 70.94% of 100.00 GB`
   * On September 3, I was able to add in a command that would turn the terminal to a new directory `cd` command
     * This helped NCBI_Blast which needs to be run in the same folder as the database files!! 
     * Awaiting outputs, then will place into full script to try on sequences 3 + 4 of hg38. If goes well, ready to run on all other sequences!
+* EDIT SCRIPT TO INCLUDE AWK FOR NESTED FASTA GRABBING!!!*
