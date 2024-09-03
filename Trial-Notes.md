@@ -272,3 +272,11 @@ Memory Efficiency: 70.94% of 100.00 GB`
   * `seqtk seq -A pacbio_aln.fq > pacbio_aln.fa`: gives a fasta file from a fastq file
 * Next steps are to run the mapped genomes through each pipeline and see how they compare to known repeat regions in the reference genome (must run this through each pipeline as well)
 * Also need to try pulling out known repeat regions following [this idea](https://www.seqanswers.com/forum/bioinformatics/bioinformatics-aa/34315-how-can-i-extract-the-reads-that-map-in-genomic-region).
+
+## September 2 + 3, 2024
+* Continuing to work on GFF file generation --> 
+  * When trying to run a loop over hg38 sequence 1 + 2 I was able to generate the single and nested TE files from the log
+  * The GFF file steps, running though single TEs and nested TEs were tricky
+  * On September 3, I was able to add in a command that would turn the terminal to a new directory `cd` command
+    * This helped NCBI_Blast which needs to be run in the same folder as the database files!! 
+    * Awaiting outputs, then will place into full script to try on sequences 3 + 4 of hg38. If goes well, ready to run on all other sequences!
