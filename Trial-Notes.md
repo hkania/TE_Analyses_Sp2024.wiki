@@ -281,3 +281,11 @@ Memory Efficiency: 70.94% of 100.00 GB`
     * This helped NCBI_Blast which needs to be run in the same folder as the database files!! 
     * Awaiting outputs, then will place into full script to try on sequences 3 + 4 of hg38. If goes well, ready to run on all other sequences!
 * EDIT SCRIPT TO INCLUDE AWK FOR NESTED FASTA GRABBING!!!*
+
+## September 4, 2024
+* Continuing to work on GFF file generation --> 
+  * Edited script for nested sequences to use awk instead of grep to avoid grabbing more than one entry per loop
+  * Single TE script is still running, need to update section to only include the sort step once instead of over every inserted sequence
+    * Without doing so, the step takes a day per sequence (wayyyy too long)
+  * Once finished, will need to add everything to one script again, or include the nested TE blast as a second step
+  * Still awaiting outputs, then will place into full script to try on sequences 3 + 4 of hg38. If goes well, ready to run on all other sequences!
