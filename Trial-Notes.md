@@ -289,3 +289,12 @@ Memory Efficiency: 70.94% of 100.00 GB`
     * Without doing so, the step takes a day per sequence (wayyyy too long)
   * Once finished, will need to add everything to one script again, or include the nested TE blast as a second step
   * Still awaiting outputs, then will place into full script to try on sequences 3 + 4 of hg38. If goes well, ready to run on all other sequences!
+
+## September 9, 2024
+* Continuing to work on GFF file generation, all seems to work well!
+* Ran full test on 2 hg38 sequences (7 & 8)
+* Sent gff files from hg38_7 from Garlic, EarlGrey, and RepeatModeler to Sierra to work on R script.
+* Submitted scripts for dm6, dm6_RM, myoluc, and scer. 
+  * Need to submit OrySat as well (already split up, so need to decide how to proceed)
+* Updated some things on the cluster
+* Added READMEs to genomes in datacommons
