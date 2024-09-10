@@ -1,4 +1,4 @@
-### How to get a conda environment onto the DCC (After having set up a miniconda)
+## How to get a conda environment onto the DCC (After having set up a miniconda)
 * Ask for an interactive session
   * `srun -c 2 --pty bash -i`
 * Create an empty environment
