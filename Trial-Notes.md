@@ -298,3 +298,10 @@ Memory Efficiency: 70.94% of 100.00 GB`
   * Need to submit OrySat as well (already split up, so need to decide how to proceed)
 * Updated some things on the cluster
 * Added READMEs to genomes in datacommons
+
+## September 10, 2024
+* Generated consensus fastas from mapped PacBio and Illumina reads
+  * `samtools consensus -f fasta in.bam -o cons.fa` from [here](https://www.biostars.org/p/367626/).
+  * scripts: consensus.sh
+* Put consensus sequences and reference fasta through Repeat Modeler array (need to do the same with EarlGrey & EDTA)
+  * scripts: repeat_modeler_array.sh
