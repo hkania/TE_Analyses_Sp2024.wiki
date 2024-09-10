@@ -1,52 +1,65 @@
-## Simulated Genomes Workflow
-### Packages/Software Needed
-Software can be easily installed following the descriptions [here](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/simulations/environments). Most are in a conda environment using the YML files. To clone the conda environment, in miniconda type `conda env create -f environment.yml`. 
+## Overview
+1. Generate genome model
+1. Generate artificial sequences from model
+1. Split the sequences into separate fastas
+1. Generate GFF file for each fasta specifying repeat locations, types, etc
+1. Run artificial sequences through xxx
+1. Run artificial sequences through xxx
+1. Run artificial sequences through xxx
+1. Compare GFF files
+1. Generate statistics for each software
+
+## Packages/Software Needed
+Software can be easily installed following the descriptions [here](https://github.com/hkania/TE_Analyses_Sp2024/tree/main/simulations/environments). 
+
+> Most are in a conda environment using the YML files. To clone the conda environment, in miniconda type `conda env create -f environment.yml`. 
+<details>
+  <summary>Details</summary>
+
   * Garlic (Version 1.4 is in working condition) 
-    * personal path `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/`
+    > * personal path `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/`
   * EarlGrey
     * [YML](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/earlgrey4.4.0.yaml)
-    * personal path `/hpc/group/yoderlab/hpk4/miniconda3/envs/earlgrey4.4.0`
+    > * personal path `/hpc/group/yoderlab/hpk4/miniconda3/envs/earlgrey4.4.0`
   * Repeat Modeler & Repeat Masker
     * [Specification File](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/repeatmodeler2.0.5.txt)
     * To install the software, follow the specification in the above file.
-    * personal paths `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatModeler-2.0.5` & `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatMasker/RepeatMasker`
+    > * personal paths `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatModeler-2.0.5` & `/hpc/group/yoderlab/hpk4/repeat_modeler/RepeatMasker/RepeatMasker`
   * EDTA
     * [YML](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/EDTA.yaml)
-    * personal path `/hpc/group/yoderlab/hpk4/miniconda3/envs/EDTA`
+    > * personal path `/hpc/group/yoderlab/hpk4/miniconda3/envs/EDTA`
   * SeqKit
     * [YML](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/seqkit.yaml)
-    * personal path: `/hpc/home/hpk4/miniconda3/envs/seqkit`
+    > * personal path: `/hpc/home/hpk4/miniconda3/envs/seqkit`
   * NCBI_blast
     * [YML](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/ncbi_blast.yaml)
-    * personal path: `/hpc/home/hpk4/miniconda3/envs/ncbi_blast`
+    > * personal path: `/hpc/home/hpk4/miniconda3/envs/ncbi_blast`
   * Samtools
     * [YML](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/mapping_calling.yaml)
-    * personal path: `/hpc/home/hpk4/miniconda3/envs/mapping_calling`
+    > * personal path: `/hpc/home/hpk4/miniconda3/envs/mapping_calling`
   * BWA
     * [YML](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/mapping_calling.yaml)
-    * personal path: `/hpc/home/hpk4/miniconda3/envs/mapping_calling`
+    > * personal path: `/hpc/home/hpk4/miniconda3/envs/mapping_calling`
   * Trimmomatic
     * [YML](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/trimmomatic.yaml)
-    * personal path: `/hpc/group/yoderlab/hpk4/miniconda3/envs/trimmomatic`
+    > * personal path: `/hpc/group/yoderlab/hpk4/miniconda3/envs/trimmomatic`
+</details>
 
-### Below is information for accessing and running various programs for TE_benchmarking
+## Commands for GARLICv1.4
+### 1. Generate Genome Model
+1. Dependencies
+2. To generate a new model (ie. a species to build simulated genomes from) run [this script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38.sh). ###EDIT TO HAVE GENERAL SCRIPT FOR PASTING
+> Be sure to run this script within the Garlic folder so it can point correctly to `bin/createModel.pl`
+  > * [Example Script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38.sh)
+<details>
+  <summary>Script_Details</summary>
 
-### Commands for GARLICv1.4
-#### Model Building
-* To generate a simulated genome, first we need to generate the background sequence with Garlic. 
-  * The program is installed on the cluster at this path
-
-`cd /datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4`
-
-* To generate a new model (ie. a species to build simulated genomes from) run [this script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38.sh).
-  * [Example Script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38.sh)
-  * _Be sure to run this script within the Garlic folder so it can point correctly to `bin/createModel.pl`_
-  * SLURM set up (mirrors the Duke DCC cluster set-up, you will need to mirror your HPC's set-up)
+#### SLURM set-up (mirrors the Duke DCC cluster set-up, you will need to mirror your HPC's set-up)
     * `--mem`: how much memory to use (10G was enough for human genome, needed much more for the rice genome)
     * `--partition`: partition to run the job on, scavenger will choose any but may be superseded by jobs sent specifically to users on that partition
     * `--mail-type`: version ALL sends an email for everything related to the job, if it works you should receive a 'Began' and 'Ended' email
     * `--mail-user`: which email to send the messages to
-  * Flags:
+#### Flags:
     * `-v`: verbose, will return the program's messages while running
     * `-m`: model name, choose something that will fit your nomenclature scheme
     * `-f`: path to the fasta file
@@ -54,35 +67,71 @@ Software can be easily installed following the descriptions [here](https://githu
     * `-t`: path to the trf file
     * `-g`: path to the gene file (usually ensGene format)
 
+</details>
   * If it worked properly, you should run into no errors, and a new folder within `Garlic-xx/data/(model)`
 
-#### Artificial Sequence Generating
-* To generate a simulated sequence from that model, run [this script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38_100Mb_10.sh).
-    * [Example Script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38_100Mb_10.sh)
-  * If it worked properly, you should run into no errors and 6 new files with the output prefix should appear in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4`
+### 2. Generate Artificial Sequences
+1. Dependencies
+* You need to have
+2. To generate a simulated sequence from that model, run [this script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38_100Mb_10.sh). ###EDIT TO HAVE GENERAL SCRIPT FOR PASTING
+> Be sure to run this script within the Garlic folder so it can point correctly to `bin/createModel.pl`
+  > * [Example Script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38_100Mb_10.sh)
+<details>
+  <summary>Script_Details</summary>
 
-`perl bin/createFakeSequence.pl -m (Org) -s (size, 10000 for 10kb) -o (prefix for the output files, output_prefix) -v -N 10 --align --write_base`
-  * Flags:
+#### SLURM set-up (mirrors the Duke DCC cluster set-up, you will need to mirror your HPC's set-up)
+    * `--mem`: how much memory to use (5G was enough for human genome, needed much more for the rice genome. May need to play around with this for your genome(s))
+    * `--error`: where to put the job's error file. Will be in relation to where the job is submitted
+    * `--output`: where to put the job's output file. Will be in relation to where the job is submitted
+#### Flags:
     * `-v`: verbose, print the output (will go to the error file associated with the submission script)
     * `-N 10`: generate 10 sequences, each of the specified length
     * `--align`: write a file which includes the alignments of each repeat inserted into the artificial background sequence (will be used to benchmark the genomic positions of each insert to identify false positives/negatives down to individual base-pairs)
     * `--write-base`: write a file with the base fasta which includes no repeats (will be used to test the pipelines on sequences lacking repeat content)
-  * See example script [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/dros6_100Mb_10.sh)
-  * Generated sequences can be found in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/fake_fastas`
 
-### Commands for SeqKit
+</details>
+
+  * If it worked properly, you should run into no errors and 6 new files with the output prefix should appear in `Garlic-1.4`
+  > * Personal path: Generated sequences can be found in `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/fake_fastas`
+
+
+### 3. Spliting the Sequences 
 * The generated sequences will all be in one file, each with a header ###ARTIFICIAL SEQUENCE (NUMBER)###
-* To split them into corresponding sequences, you will need to do the following steps:
+* To split them into corresponding sequences, you will need to do the following steps **AFTER** installing the seqkit environment to your conda either through bioconda or using this [YML](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/environments/seqkit.yaml).
 
-`source /hpc/home/hpk4/miniconda3/etc/profile.d/conda.sh`
+1. `source PATH/TO/CONDA.sh`
+  > * Personal path: `source /hpc/home/hpk4/miniconda3/etc/profile.d/conda.sh`
 
-`conda activate seqkit`
+2. `conda activate seqkit`
 
-`seqkit split (path to file) -i`
-* Flags:
-    * `-i`: split by sequence ID
+3. `seqkit split PATH/TO/FILE -i`
+    * Flags:
+      * `-i`: split by sequence ID
 
-### Commands for GFF File Generation (In progress)
+### 4. Generating GFF Files (In progress)
+* Once the sequences are split by fasta, you will need to generate a GFF file to compare the outputs of TE discovery pipelines to the 'reference' artificial sequence generated by Garlic. Garlic does not generate a GFF file for you.
+1. Dependencies
+  * You need to know the location of the Garlic log file produced from [this script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38_100Mb_10.sh). ###EDIT WITH GENERAL SCRIPT ONCE MADE
+  * You need to know the folder which houses the split Garlic fastas produced by seqkit above (see step 3).
+2. To generate a GFF file from Garlic log files, run [this script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/gff_file_generation/gff_generation.sh). ##NEED TO EDIT FOR MORE GENERAL SCRIPT
+  > * [Example Script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/gff_file_generation/gff_generation.sh)
+
+<details>
+  <summary>Script_Details</summary>
+#### See script for commented details! (LINK HERE)
+
+#### SLURM set-up (mirrors the Duke DCC cluster set-up, you will need to mirror your HPC's set-up)
+    * `--mem`: how much memory to use (10G was enough for 5 S.cerevisiae genomes. You may need to play around with this for your genome(s))
+#### Variables:
+    * `END`: total number of sequences generated with Garlic run, minus 1
+    * `model`: which model you are trying to generate GFF files for
+    * `out_header`: output file header of the log error file produced from [this script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38_100Mb_10.sh). This will be specific to your run, so be careful! Note, you can ignore this if you provide the full log_file path below
+    * `log_file`: path to the log error file produced from [this script](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/model_building/hg38_100Mb_10.sh).
+    * `LAST`: the variable end plus 1 to account for the last sequence generated
+####EDITTT
+
+</details>
+LEFT OFF HERE ON 9/10/2024
 
 ### Commands for Earlgrey
 #### Generating environment
