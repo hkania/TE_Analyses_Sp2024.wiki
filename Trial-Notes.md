@@ -305,3 +305,15 @@ Memory Efficiency: 70.94% of 100.00 GB`
   * scripts: consensus.sh
 * Put consensus sequences and reference fasta through Repeat Modeler array (need to do the same with EarlGrey & EDTA)
   * scripts: repeat_modeler_array.sh
+
+## September 11, 2024
+* Pacbio consensus did not return a good result. Trying to remap using pacbio tools.
+* created conda environment
+  * requires python 2.7
+  * `conda create -n smrtlink`
+  * `conda install python=2.7`
+  * `conda install -c bioconda pbbam pbmarkdup pbmm2 pbsv pbtk trgt pbcore lima`
+* Indexed reference genome
+  * `pbmm2 index GCF_000001215.4_Release_6_plus_ISO1_MT_genomic.fasta ref.mmi --preset SUBREAD`
+* Mapped with pbmm2
+  * `pbmm2 align ../ncbi_dataset/ref.mmi pacbio_fastq.fofn pacbio_pbmm2.bam --sort --rg '@RG\tID:myid\tSM:SRR11906525'`
