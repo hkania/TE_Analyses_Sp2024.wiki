@@ -317,3 +317,9 @@ Memory Efficiency: 70.94% of 100.00 GB`
   * `pbmm2 index GCF_000001215.4_Release_6_plus_ISO1_MT_genomic.fasta ref.mmi --preset SUBREAD`
 * Mapped with pbmm2
   * `pbmm2 align ../ncbi_dataset/ref.mmi pacbio_fastq.fofn pacbio_pbmm2.bam --sort --rg '@RG\tID:myid\tSM:SRR11906525'`
+
+## September 12, 2024
+* Continue to make alignment of pacbio reads using smrtlink software to eventually get a consensus sequence that is not all NNN
+* Marked duplicates after sorting
+  * `pbmarkdup -r pacbio_pbmm2.bam pacbio_pbmm2.markdup.bam`
+  * ended up using a script to do in the background with 10G of memory
