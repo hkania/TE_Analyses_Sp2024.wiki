@@ -322,4 +322,9 @@ Memory Efficiency: 70.94% of 100.00 GB`
 * Continue to make alignment of pacbio reads using smrtlink software to eventually get a consensus sequence that is not all NNN
 * Marked duplicates after sorting
   * `pbmarkdup -r pacbio_pbmm2.bam pacbio_pbmm2.markdup.bam`
-  * ended up using a script to do in the background with 10G of memory
+  * ended up using a script to do in the background with 60G of memory
+
+## September 17, 2024
+* Markdups failed, needed to specify `--ignore-read-names` in script, so did that and submitted to see if it would work
+* Also submitted job to get consensus fasta from the re-done pacbio alignment (stats are different for this alignment, wondering if that alone will solve the issue of the NNNNs in the consensus from before)
+  * New alignment stats `/datacommons/yoderlab/users/hkania/drosophila/mapped/pacbio/flagstat.pacbio2.txt`
