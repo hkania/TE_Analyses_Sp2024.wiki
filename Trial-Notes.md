@@ -328,3 +328,7 @@ Memory Efficiency: 70.94% of 100.00 GB`
 * Markdups failed, needed to specify `--ignore-read-names` in script, so did that and submitted to see if it would work
 * Also submitted job to get consensus fasta from the re-done pacbio alignment (stats are different for this alignment, wondering if that alone will solve the issue of the NNNNs in the consensus from before)
   * New alignment stats `/datacommons/yoderlab/users/hkania/drosophila/mapped/pacbio/flagstat.pacbio2.txt`
+
+## September 18, 2024
+* Markdups ran, but the resulting consensus sequence from that bam did not return anything
+* Followed some steps suggested by ChatGPT to build a script to run bcftools and then find the consensus sequence. Submitted the script awaiting return.
