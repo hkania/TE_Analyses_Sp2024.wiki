@@ -332,3 +332,11 @@ Memory Efficiency: 70.94% of 100.00 GB`
 ## September 18, 2024
 * Markdups ran, but the resulting consensus sequence from that bam did not return anything
 * Followed some steps suggested by ChatGPT to build a script to run bcftools and then find the consensus sequence. Submitted the script awaiting return.
+
+## September 20, 2024
+* Attempting to download different long reads and align to reference to maintain quality scores --> wondering if by removing that data with dumpbase I made an error... to be determined
+  * Link to entire [bioproject](https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=SRP265570&o=acc_s%3Aa)
+* Working on fixing bugs in GFF file generation
+  * Included fixing the nested_gff.awk script so that there are only 9 resulting columns
+  * Included fixing the echo command that prints the full-length nested TE to ensure that the stop position is actually recorded (it was not before due to incorrect variable specification)
+* This weekend will make sure things run correctly and then send updated information to Sierra before we meet on Monday
