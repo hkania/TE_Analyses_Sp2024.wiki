@@ -349,3 +349,4 @@ Memory Efficiency: 70.94% of 100.00 GB`
 * Updated RepeatMasker to v4.1.7 as found [this issue](https://github.com/Dfam-consortium/FamDB/issues/11) where the sequences from famdb are likely not read correctly by RepeatMasker famdb.py script. This could be causing the high number of unknowns output by RepeatModeler and EarlGrey.
 * To test this hypothesis, I re-submitted the _Drosophila_ reference genome to RepeatModeler to compare the outputs.
 * Worked on generating consensus from long-reads, needed to specify `--mode simple` in `samtools consensus` command
+* Submitted first EDTA trial run array over 2 full fastas to see if it runs and the results
