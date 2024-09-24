@@ -340,3 +340,11 @@ Memory Efficiency: 70.94% of 100.00 GB`
   * Included fixing the nested_gff.awk script so that there are only 9 resulting columns
   * Included fixing the echo command that prints the full-length nested TE to ensure that the stop position is actually recorded (it was not before due to incorrect variable specification)
 * This weekend will make sure things run correctly and then send updated information to Sierra before we meet on Monday
+
+## September 23, 2024
+* Submitted _Drosophila_ reference genome to RepeatModeler.
+* Tried to see if there is a way to get the consensus from long-reads. So far, out of luck.
+
+## September 24, 2024
+* Updated RepeatMasker to v4.1.7 as found [this issue](https://github.com/Dfam-consortium/FamDB/issues/11) where the sequences from famdb are likely not read correctly by RepeatMasker famdb.py script. This could be causing the high number of unknowns output by RepeatModeler and EarlGrey.
+* To test this hypothesis, I re-submitted the _Drosophila_ reference genome to RepeatModeler to compare the outputs.
