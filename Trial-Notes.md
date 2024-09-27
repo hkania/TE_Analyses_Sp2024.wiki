@@ -350,3 +350,9 @@ Memory Efficiency: 70.94% of 100.00 GB`
 * To test this hypothesis, I re-submitted the _Drosophila_ reference genome to RepeatModeler to compare the outputs.
 * Worked on generating consensus from long-reads, needed to specify `--mode simple` in `samtools consensus` command
 * Submitted first EDTA trial run array over 2 full fastas to see if it runs and the results
+
+## September 27, 2024
+* Updated RepeatModeler and RepeatMasker to have 4.1.7 of Masker as well as all Dfam files
+* Submitted Drosophila reference genome in that environment to see if we get less unknowns returned
+* Edited EDTA scripts after myoluc was completed successfully --> should have human genome to send to Sierra soon!
+* Still need to run base fastas in EDTA (submit script once others are completed)
