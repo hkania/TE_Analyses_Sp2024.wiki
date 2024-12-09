@@ -356,3 +356,17 @@ Memory Efficiency: 70.94% of 100.00 GB`
 * Submitted Drosophila reference genome in that environment to see if we get less unknowns returned
 * Edited EDTA scripts after myoluc was completed successfully --> should have human genome to send to Sierra soon!
 * Still need to run base fastas in EDTA (submit script once others are completed)
+
+## December 9, 2024
+* Returning to arabidopsis genome generation after rice genome gave little TEs in simulated sequences (if successful, need to delete old sequences from orySat)
+* found bigBed formats for necessary files (excluding RM file, which will need to be ran on arabidopsis to generate the output file needed for GARLIC)
+* downloaded necessary packages to extract BigBedtoBed and downstream files into `/datacommons/yoderlab/programs`
+`wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/bigBedToBed`
+`chmod a+x bigBedToBed`
+`wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/bedToGenePred`
+`chmod a+x bedToGenePred`
+`wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/genePredToGtf`
+`chmod a+x genePredToGtf`
+*
+* download associated fasta file using ncbi_datasets in home conda environment
+`datasets download genome accession GCF_000001735.3 --include genome
