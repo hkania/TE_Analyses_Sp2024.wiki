@@ -363,10 +363,24 @@ Memory Efficiency: 70.94% of 100.00 GB`
 * downloaded necessary packages to extract BigBedtoBed and downstream files into `/datacommons/yoderlab/programs`
 `wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/bigBedToBed`
 `chmod a+x bigBedToBed`
+
 `wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/bedToGenePred`
 `chmod a+x bedToGenePred`
+
 `wget http://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/genePredToGtf`
 `chmod a+x genePredToGtf`
-*
+
+* turn into .gtf and .trf.bed files in `/cwork/hpk4/arabidopsis`
+
+_GTF File_
+1. `/datacommons/yoderlab/programs/bedToGenePred test.bed pred`
+2. `/datacommons/yoderlab/programs/genePredToGtf file pred test.gtf`
+
+_TRF File_
+1. `/datacommons/yoderlab/programs/bigBedToBed araTha1.simpleRepeat.bb araTha1.trf.bed`
+
 * download associated fasta file using ncbi_datasets in home conda environment
-`datasets download genome accession GCF_000001735.3 --include genome
+`datasets download genome accession GCF_000001735.3 --include genome`
+
+* submitted repeatmasker script for arabidopsis genome using the updated Dfam library to get output alignment files for GARLIC
+  * will need to run this for the drosophila and scer genomes to redo GARLIC models
