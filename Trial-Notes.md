@@ -391,3 +391,20 @@ _TRF File_
 * Sent the new 5 chromosome subsetted genome at `/cwork/hpk4/arabidopsis/fasta/arabidop_auto.fa` through repeatmasker (could also use the UCSC version [here](https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/GCF_000001735.3.repeatMasker.out.gz) if this does not work, but uses an older version of RM)
 * Needed to reformat the trf file and include the non-autosomes. Did so by using awk to change the trf column (4th column) and by using sed to rename the chromosomes in `/cwork/hpk4/arabidopsis/fasta/GCF_000001735.3.fa`
 * submitted script to generate arabidopsis simulated sequence `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/scripts/arabidop_100Mb.sh`
+  * was successful!! sequence can be found here `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/fake_fastas/ara1`
+  * went though and mirrored previous naming schema for downstream scripting
+* backed up arabidopsis files used to generate GARLIC model to `/datacommons/yoderlab/users/hkania/genome_backups/araTha1` and made a README.md file
+
+**TO DO**
+1. Generate new models for sacCer and dm6_RM
+2. Generate new simulated sequences for sacCer and dm6_RM
+3. Run arabidopsis simulated sequence through gff script to see if ti works and how to fix it
+4. Fix gff script
+5. Re-run arabidopsis simulated sequence through gff script
+6. Run new sacCer and dm6_RM simulated sequences through gff script
+7. Run old simulated sequences through GFF script to clean up the final GFFs
+8. Upload final GFFs to shared GitHub with Sierra
+9. Move onto downstream analyses
+  * Includes RM2, EG, and EDTA runs
+  * Includes stats
+  * Includes plotting
