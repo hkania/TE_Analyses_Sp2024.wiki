@@ -389,3 +389,5 @@ _TRF File_
 * GARLIC run did not work as the NCBI genome did not use the same nomenclature as the TRF or ensGene files
 * Downloaded the correct fasta from https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/ and then renamed the chromosomes based on the UCSC version [here](https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/GCF_000001735.3.chromAlias.txt) and finally used seqkit to subset for the 5 chromosomes.
 * Sent the new 5 chromosome subsetted genome at `/cwork/hpk4/arabidopsis/fasta/arabidop_auto.fa` through repeatmasker (could also use the UCSC version [here](https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/GCF_000001735.3.repeatMasker.out.gz) if this does not work, but uses an older version of RM)
+* Needed to reformat the trf file and include the non-autosomes. Did so by using awk to change the trf column (4th column) and by using sed to rename the chromosomes in `/cwork/hpk4/arabidopsis/fasta/GCF_000001735.3.fa`
+* submitted script to generate arabidopsis simulated sequence `/datacommons/yoderlab/programs/Garlic-1.4/Garlic-1.4/scripts/arabidop_100Mb.sh`
