@@ -384,3 +384,8 @@ _TRF File_
 
 * submitted repeatmasker script for arabidopsis genome using the updated Dfam library to get output alignment files for GARLIC
   * will need to run this for the drosophila and scer genomes to redo GARLIC models
+
+## December 10, 2024
+* GARLIC run did not work as the NCBI genome did not use the same nomenclature as the TRF or ensGene files
+* Downloaded the correct fasta from https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/ and then renamed the chromosomes based on the UCSC version [here](https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/GCF_000001735.3.chromAlias.txt) and finally used seqkit to subset for the 5 chromosomes.
+* Sent the new 5 chromosome subsetted genome at `/cwork/hpk4/arabidopsis/fasta/arabidop_auto.fa` through repeatmasker (could also use the UCSC version [here](https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/GCF_000001735.3.repeatMasker.out.gz) if this does not work, but uses an older version of RM)
