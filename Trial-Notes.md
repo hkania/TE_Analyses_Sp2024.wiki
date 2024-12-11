@@ -395,12 +395,18 @@ _TRF File_
   * went though and mirrored previous naming schema for downstream scripting
 * backed up arabidopsis files used to generate GARLIC model to `/datacommons/yoderlab/users/hkania/genome_backups/araTha1` and made a README.md file
 
+## December 11, 2024
+* Ran GFF script on arabidopsis and started to run on Human
+  * Final arabidopsis GFF at `/datacommons/yoderlab/users/hkania/garlic_gffs/ara1/ara1_artificial_sequence_1_final.gff`
+* Realized that GFF script used for poster making in human model was erroneous - it was the EG gff file with GARLIC inserted into the second column. Need to remake the GFF from scratch and test MCC scores again!
+* Added files to date to both GitHubs
+
 **TO DO**
 1. Generate new models for sacCer and dm6_RM
 2. Generate new simulated sequences for sacCer and dm6_RM
-3. Run arabidopsis simulated sequence through gff script to see if ti works and how to fix it
-4. Fix gff script
-5. Re-run arabidopsis simulated sequence through gff script
+3. Run arabidopsis simulated sequence through gff script to see if it works and how to fix it (x)
+4. Fix gff script (x, needs checked with Hg38 & Scer)
+5. Re-run arabidopsis simulated sequence through gff script (x)
 6. Run new sacCer and dm6_RM simulated sequences through gff script
 7. Run old simulated sequences through GFF script to clean up the final GFFs
 8. Upload final GFFs to shared GitHub with Sierra
