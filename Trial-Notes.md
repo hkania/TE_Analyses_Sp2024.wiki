@@ -401,11 +401,28 @@ _TRF File_
 * Realized that GFF script used for poster making in human model was erroneous - it was the EG gff file with GARLIC inserted into the second column. Need to remake the GFF from scratch and test MCC scores again!
 * Added files to date to both GitHubs
 
+## December 12, 2024
+* Updated GFF file to full extent and uploaded to GitHub [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/scripts/artificial_seq/gff_file_generation/gff_generation.sh).
+* Finished hg38 GFF file generation and updated MCC scores [here](https://docs.google.com/document/d/1QbbmyPGZh3xmdBlrDFBS7her-FFm2A-f9JfbQ9SBRng/edit?tab=t.0).
+* Started generation of Dros6 model with updated repeatmasker
+  * Sent genome through repeatmasker
+    * Script at `/cwork/hpk4/new_RM/dros/scripts/repeat_masker.sh`
+    * Used the files linked [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/example_data/garlic_build_params/dm6_README.md) and at this path `/datacommons/yoderlab/users/hkania/benchmarking/genome_backups/dm6`
+* Started generation of sacCer model with updated repeatmasker
+  * Sent each chromosome through repeatmasker
+    * Script at `/cwork/hpk4/new_RM/scer/scripts/repeat_masker_array.sh`
+    * Used the files linked [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/example_data/garlic_build_params/sacCer3_README.md) and at this path `/datacommons/yoderlab/users/hkania/benchmarking/genome_backups/sacCer3`
+* Sent old sacCer through GFF file generation to see if same [output](https://github.com/sierraseifert/TE_Fall24/blob/main/gffs/scer/scer_2_Garlic.gff) as before.
+
 **TO DO**
 1. Generate new models for sacCer and dm6_RM
+  * dm6_RM2 (x)
+  * sacCer
 2. Generate new simulated sequences for sacCer and dm6_RM
+  * dm6_RM2
+  * sacCer
 3. Run arabidopsis simulated sequence through gff script to see if it works and how to fix it (x)
-4. Fix gff script (x, needs checked with Hg38 & Scer)
+4. Fix gff script (x)
 5. Re-run arabidopsis simulated sequence through gff script (x)
 6. Run new sacCer and dm6_RM simulated sequences through gff script
 7. Run old simulated sequences through GFF script to clean up the final GFFs
