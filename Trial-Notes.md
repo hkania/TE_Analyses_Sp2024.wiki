@@ -414,19 +414,39 @@ _TRF File_
     * Used the files linked [here](https://github.com/hkania/TE_Analyses_Sp2024/blob/main/simulations/example_data/garlic_build_params/sacCer3_README.md) and at this path `/datacommons/yoderlab/users/hkania/benchmarking/genome_backups/sacCer3`
 * Sent old sacCer through GFF file generation to see if same [output](https://github.com/sierraseifert/TE_Fall24/blob/main/gffs/scer/scer_2_Garlic.gff) as before.
 
+## December 13, 2024
+* Uploaded cleaned garlic gff files generated using gff generation script to Sierra's github site
+* Made model for s. cerevisiae using updated repeatmasker with full DFAM database
+* Generated drosophila 100Mb sequence
+* Started to generate s. cerevisiae 100Mb sequence
+* Sent drosophila sequence through GFF generation script (to be uploaded once complete)
+
 **TO DO**
 1. Generate new models for sacCer and dm6_RM
   * dm6_RM2 (x)
-  * sacCer
+  * sacCer (x)
 2. Generate new simulated sequences for sacCer and dm6_RM
-  * dm6_RM2
+  * dm6_RM2 (x)
   * sacCer
 3. Run arabidopsis simulated sequence through gff script to see if it works and how to fix it (x)
 4. Fix gff script (x)
 5. Re-run arabidopsis simulated sequence through gff script (x)
 6. Run new sacCer and dm6_RM simulated sequences through gff script
+  * dm6_RM2 (x)
+  * sacCer
 7. Run old simulated sequences through GFF script to clean up the final GFFs
+  * hum (x)
+  * scer (x)
+  * myoluc, just the end of the program
+  * dros6, just the end of the program
 8. Upload final GFFs to shared GitHub with Sierra
+  * hum (x)
+  * old scer (x)
+  * old dros6
+  * myoluc
+  * arabidopsis (x)
+  * new scer
+  * dros6_RM2
 9. Move onto downstream analyses
   * Includes RM2, EG, and EDTA runs
   * Includes stats
