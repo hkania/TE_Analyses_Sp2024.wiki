@@ -421,33 +421,60 @@ _TRF File_
 * Started to generate s. cerevisiae 100Mb sequence
 * Sent drosophila sequence through GFF generation script (to be uploaded once complete)
 
+## December 16, 2024
+* Submitted arabidopsis and drosophila genomes through repeatmodeler2 + earlgrey
+* Finished drosophila GARLIC GFF file
+  * Required 4 manual edits for ncbi_blast nested elements that did not work with the work-count at 4 (all Gypsy or Jockey elements)
+      * Within nested elements at stop positions 19122966, 35918152, 46027046, & 89533216
+      * Necessitated pulling out each element using commands within the main script, then using an [online aligner](https://en.vectorbuilder.com/tool/sequence-alignment.html) to find where each sequence sat, double checking that the start and end positions were correct using seqkit subseq -r command, and finally updating the GFF file to include these elements and their specific fields to mirror the GFF file output
+      * See gff file [here](https://github.com/sierraseifert/TE_Fall24/blob/main/gffs/drosophila/dm6_RM_2_1.Garlic.gff)
+* Re-submitted script to generate 100Mb yeast genome, as the node which the old script was running encountered an issue
+* Running Scer genome through repeatmasker again to retry the model build. Something is going on
+  * This worked! Issue with previous alignment file
+* Started on EDTA analyses for all genomes
+  * Also redoing human just in case!
+  * Step by step - first LTRs, then helitrons, then SINEs
+* Submitted scer through GFF file generation script
+
+## December 18, 2024
+* Met with Sierra
+* Redid arabidopsis 100Mb sequence as some program entered weird letters and messed up the fasta file
+* Sent all genomes through EDTA SINE (minus new arabidopsis and scer sequences)
+* Sent new arabidopsis and scer sequences through earlgrey
+* Cleaned up Sierra's github, including gff nomenclature and README.md file for gff folder
+  * Moved gff files to that folder from myotis, dmel old, dmel new, human
+
 **TO DO**
-1. Generate new models for sacCer and dm6_RM
+1. Generate new models for sacCer and dm6_RM (x)
   * dm6_RM2 (x)
   * sacCer (x)
-2. Generate new simulated sequences for sacCer and dm6_RM
+2. Generate new simulated sequences for sacCer and dm6_RM (x)
   * dm6_RM2 (x)
-  * sacCer
+  * sacCer (x)
 3. Run arabidopsis simulated sequence through gff script to see if it works and how to fix it (x)
 4. Fix gff script (x)
 5. Re-run arabidopsis simulated sequence through gff script (x)
-6. Run new sacCer and dm6_RM simulated sequences through gff script
+6. Run new sacCer and dm6_RM simulated sequences through gff script (x)
   * dm6_RM2 (x)
-  * sacCer
+  * sacCer (x)
 7. Run old simulated sequences through GFF script to clean up the final GFFs
   * hum (x)
   * scer (x)
   * myoluc, just the end of the program
   * dros6, just the end of the program
 8. Upload final GFFs to shared GitHub with Sierra
-  * hum (x)
-  * old scer (x)
-  * old dros6
-  * myoluc
-  * arabidopsis (x)
-  * new scer
-  * dros6_RM2
+  * hum (x, -new EDTA)
+  * old scer (x, -new EDTA)
+  * old dros6 (need to upload Garlic + EDTA)
+  * myoluc (need to upload Garlic + EDTA)
+  * arabidopsis (need to update with new sequences)
+  * new scer (need to update with new sequences)
+  * dros6_RM2 (x, -EDTA)
 9. Move onto downstream analyses
-  * Includes RM2, EG, and EDTA runs
+  * Includes 
+    * RM2, (need to do scer, arabidop)
+    * EG, (need to do scer, arabidop)
+    * and EDTA runs (finish all, and also do arabidop & scer)
   * Includes stats
   * Includes plotting
+10. Upload repeatmodeler fasta files to github
