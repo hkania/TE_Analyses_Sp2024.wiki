@@ -478,3 +478,16 @@ _TRF File_
   * Includes stats
   * Includes plotting
 10. Upload repeatmodeler fasta files to github
+
+
+-------------------
+-------------------
+-------------------
+
+# Mobile DNA ReSubmission!
+
+## September 22, 2025
+* After much trial and error, I was able to get snakemake 9.11 working with slurm!
+  * Goal: to get the snakemake to also run Garlic if someone wants to have it start with a new genome!
+  * So far, I updated snakemake to 9.11.4 & created a slurm profile that works to submit the garlic GFF generation job to the cluster.
+    * Need to be aware of: (1) you must provide a yaml file for the NCBI blast+ conda environment (which will be provided to users if they decide to go this route) (2) you must have the environment generated in a directory that is within a compatible file system. For example, if the environment is written to /work on the Duke cluster the snakemake will fail! (3) you need to install the [slurm executor pluggin](https://snakemake.github.io/snakemake-plugin-catalog/plugins/executor/slurm.html) in order for the slurm profile to be read correctly.
